@@ -40,6 +40,28 @@ async function launchBrowser() {
     turnstile: true,
     connectOption: { defaultViewport: null },
     disableXvfb: false,
+    args: [
+      '--no-sandbox',
+      '--disable-dev-shm-usage',
+      '--disable-gpu',
+      '--disable-software-rasterizer',
+      '--disable-extensions',
+      '--disable-background-networking',
+      '--disable-background-timer-throttling',
+      '--disable-renderer-backgrounding',
+      '--disable-backgrounding-occluded-windows',
+      '--disable-ipc-flooding-protection',
+      '--disable-component-update',
+      '--disable-sync',
+      '--disable-default-apps',
+      '--disable-translate',
+      '--disable-notifications',
+      '--mute-audio',
+      '--no-first-run',
+      '--disable-features=Translate,OptimizationHints,MediaRouter,DialMediaRouteProvider,CalculateNativeWinOcclusion,InterestFeedContentSuggestions,CertificateTransparencyComponentUpdater,AutofillServerCommunication,PrivacySandboxSettings4,RenderDocument',
+      '--memory-pressure-off',
+      '--window-size=800,600',
+    ],
   })
   browser = result.browser
   page = await browser.newPage()

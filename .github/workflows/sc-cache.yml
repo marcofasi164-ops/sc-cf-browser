@@ -1,0 +1,36 @@
+name: SC Cache Update
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install
+      - name: Install Chrome + Xvfb
+        run: |
+          wget -q https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+          sudo apt-get install -y ./google-chrome-stable_current_amd64.deb xvfb || true
+          rm google-chrome-stable_current_amd64.deb
+          google-chrome-stable --version
+          Xvfb :99 -screen 0 1280x720x24 -ac -nolisten tcp &
+          sleep 2
+      - name: Run SC cache
+        run: node scripts/cache-sc.mjs
+        env:
+          CHROME_PATH: /usr/bin/google-chrome-stable
+          DISPLAY: :99
+      - name: Commit cache
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add cache/
+          git diff --staged --quiet || (git commit -m "Update SC cache" && git push)

@@ -1,41 +1,29 @@
 # Dockerfile per SC CF Browser Server
-# Base: node:20-bookworm (NOT slim — has more system libs preinstalled)
-# Installs chromium + Xvfb via apt
+# Usa Google Chrome UFFICIALE (non chromium apt) — necessario per il bypass Turnstile
+# Base: node:20-bookworm (full, ha tutte le dipendenze di sistema)
 
 FROM node:20-bookworm
 
-# Installa chromium + Xvfb + dipendenze
+# Installa dipendenze di sistema + Google Chrome + Xvfb
 RUN apt-get update && apt-get install -y --no-install-recommends \
-    chromium \
+    curl gnupg ca-certificates wget \
     xvfb \
-    dbus \
-    libnss3 \
-    libatk1.0-0 \
-    libatk-bridge2.0-0 \
-    libcups2 \
-    libdrm2 \
-    libxkbcommon0 \
-    libxcomposite1 \
-    libxdamage1 \
-    libxfixes3 \
-    libxrandr2 \
-    libgbm1 \
-    libasound2 \
-    libpango-1.0-0 \
-    libcairo2 \
-    libatspi2.0-0 \
-    libxshmfence1 \
-    fonts-liberation \
-    fonts-noto-color-emoji \
+    libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 \
+    libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 \
+    libgbm1 libasound2 libpango-1.0-0 libcairo2 libatspi2.0-0 \
+    libxshmfence1 libdbus-1-3 libgtk-3-0 libx11-xcb1 \
+    fonts-liberation fonts-noto-color-emoji \
+    && wget -q https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb -O /tmp/chrome.deb \
+    && apt-get install -y --no-install-recommends /tmp/chrome.deb || apt-get install -yf \
+    && rm /tmp/chrome.deb \
     && rm -rf /var/lib/apt/lists/*
 
-# Verifica chromium
-RUN chromium --version
+# Verifica chrome
+RUN google-chrome --version
 
-# Set env vars
-ENV CHROME_PATH=/usr/bin/chromium
+ENV CHROME_PATH=/usr/bin/google-chrome-stable
 ENV PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true
-ENV PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium
+ENV PUPPETEER_EXECUTABLE_PATH=/usr/bin/google-chrome-stable
 ENV DISPLAY=:99
 
 WORKDIR /app

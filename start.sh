@@ -14,20 +14,18 @@ else
   echo "[start.sh] Xvfb started (PID $XVFB_PID), DISPLAY=:99"
 fi
 
-# Check chrome is available
-echo "[start.sh] Chrome path: $CHROME_PATH"
-if [ -x "$CHROME_PATH" ]; then
-  echo "[start.sh] Chrome found: $($CHROME_PATH --version 2>&1)"
-else
-  echo "[start.sh] WARNING: Chrome not found at $CHROME_PATH"
-  # Try to find it
-  for p in /usr/bin/chromium /usr/bin/google-chrome /usr/bin/google-chrome-stable /usr/bin/chromium-browser; do
-    if [ -x "$p" ]; then
-      echo "[start.sh] Found chrome at: $p"
-      export CHROME_PATH=$p
-      break
-    fi
-  done
+# Check chrome is available — try multiple paths
+echo "[start.sh] Looking for Chrome..."
+for p in /usr/bin/google-chrome-stable /usr/bin/google-chrome /usr/bin/chromium /usr/bin/chromium-browser; do
+  if [ -x "$p" ]; then
+    echo "[start.sh] Found chrome at: $p ($($p --version 2>&1))"
+    export CHROME_PATH=$p
+    break
+  fi
+done
+
+if [ -z "$CHROME_PATH" ]; then
+  echo "[start.sh] WARNING: No chrome binary found!"
 fi
 
 echo "[start.sh] Starting Node server..."

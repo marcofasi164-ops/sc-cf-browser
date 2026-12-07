@@ -1,0 +1,504 @@
+[
+  {
+    "id": 45568,
+    "slug": "la-sparatoria",
+    "name": "La sparatoria",
+    "type": "movie",
+    "score": "6.4",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/aCfZEq8jvwPovTY6tt67VPJLLc7.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/aCfZEq8jvwPovTY6tt67VPJLLc7.jpg",
+    "seasonsCount": 0,
+    "plot": "Una donna enigmatica e misteriosa paga due uomini per farle da guida nel deserto. In realtà il suo scopo è quello di uccidere il fratello di una delle sue guide. Per farlo assolda anche un killer e il",
+    "year": "1966",
+    "imdbId": "tt0062262",
+    "genres": [
+      "Western",
+      "Mistero",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45346,
+    "slug": "lultimo-eroe-del-west",
+    "name": "L'ultimo eroe del West",
+    "type": "movie",
+    "score": "5.6",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/k5VvZp6NY5E7168b6fdpChmtQGI.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/k5VvZp6NY5E7168b6fdpChmtQGI.jpg",
+    "seasonsCount": 0,
+    "plot": "Un vecchio pioniere non vuole cedere la sua casa ad uno speculatore edilizio che, dopo una serie di vani sforzi, si convince a lasciarlo perdere. Ma il caparbio pioniere sarà ucciso da un aiutante del",
+    "year": "1971",
+    "imdbId": "tt0067712",
+    "genres": [
+      "Western",
+      "Commedia",
+      "Drammatico",
+      "Famiglia"
+    ]
+  },
+  {
+    "id": 45345,
+    "slug": "io-sono-valdez",
+    "name": "Io sono Valdez",
+    "type": "movie",
+    "score": "6.7",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/znTcV0pW01FXboLdRAwM3zrl17u.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/znTcV0pW01FXboLdRAwM3zrl17u.jpg",
+    "seasonsCount": 0,
+    "plot": "Il vecchio sceriffo messicano-americano Bob Valdez è sempre stato un rifugio di sanità mentale in una terra di follia quando si trattava di difendere la legge e l'ordine. Ma il contrabbandiere di armi",
+    "year": "1971",
+    "imdbId": "tt0067921",
+    "genres": [
+      "Western"
+    ]
+  },
+  {
+    "id": 45268,
+    "slug": "i-3-banditi",
+    "name": "I 3 banditi",
+    "type": "movie",
+    "score": "7.3",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/fi33gdcgTINRLWYmoSeZmyxT0px.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/fi33gdcgTINRLWYmoSeZmyxT0px.jpg",
+    "seasonsCount": 0,
+    "plot": "Un allevatore, appiedato a causa di una scommessa persa, trova un passaggio su una corriera dove viaggia anche una giovane signora. Un agguato mette i viaggiatori alla mercè di tre spietati banditi, m",
+    "year": "1957",
+    "imdbId": "tt0051047",
+    "genres": [
+      "Western"
+    ]
+  },
+  {
+    "id": 45148,
+    "slug": "shango-la-pistola-infallibile",
+    "name": "Shango, la pistola infallibile",
+    "type": "movie",
+    "score": "5.6",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/qxfsa3zF7Px7wNgFXHaZ5ZcF15T.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/qxfsa3zF7Px7wNgFXHaZ5ZcF15T.jpg",
+    "seasonsCount": 0,
+    "plot": "Il ranger Shango riesce miracolosamente a sfuggire dal maggiore sudista Droster e dal bandito messicano Martinez, che si sono insediati da padroni in un villaggio di poveri contadini, e trova rifugio ",
+    "year": "1970",
+    "imdbId": "tt0066364",
+    "genres": [
+      "Western",
+      "Azione",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 44879,
+    "slug": "django-undisputed",
+    "name": "Django Undisputed",
+    "type": "movie",
+    "score": "3.4",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/porcUhC4jqFt72TaxbjOQo2lTzL.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/porcUhC4jqFt72TaxbjOQo2lTzL.jpg",
+    "seasonsCount": 0,
+    "plot": "Determinato a ottenere giustizia, Django affronta sfide pericolose e scontri sanguinosi per ristabilire l'ordine in un territorio dominato dall'illegalità e dall'ingiustizia.",
+    "year": "2024",
+    "imdbId": "tt33040285",
+    "genres": [
+      "Western"
+    ]
+  },
+  {
+    "id": 44692,
+    "slug": "lucky-luke",
+    "name": "Lucky Luke",
+    "type": "tv",
+    "score": "6.2",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/i5b3EXnsKOWQb3P30hZukWNPr6d.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/i5b3EXnsKOWQb3P30hZukWNPr6d.jpg",
+    "seasonsCount": 0,
+    "plot": "Daisy Town è una tipica cittadina del Far West che può contare per la sua sicurezza sullo sceriffo Lucky Luke, del quale è innamorata Lotta Legs, proprietaria del saloon. Lucky Luke e il suo fidato de",
+    "year": "1992",
+    "imdbId": "tt0346328",
+    "genres": [
+      "Western",
+      "Commedia"
+    ]
+  },
+  {
+    "id": 43871,
+    "slug": "damnation",
+    "name": "Damnation",
+    "type": "tv",
+    "score": "7.6",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/rmoUClMYqrQ7EWWQXvgzWcjlb1W.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/rmoUClMYqrQ7EWWQXvgzWcjlb1W.jpg",
+    "seasonsCount": 0,
+    "plot": "Seth Davenport si traveste da predicatore di una piccola città dell'Iowa nella speranza di iniziare una vera e propria insurrezione contro lo status quo, ignaro che un magnate industriale ha assunto u",
+    "year": "2017",
+    "imdbId": "tt6106704",
+    "genres": [
+      "Western"
+    ]
+  },
+  {
+    "id": 43359,
+    "slug": "la-citta-della-paura",
+    "name": "La città della paura",
+    "type": "movie",
+    "score": "6.6",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/g5w4TvB36r71g8Sjnv1ArjlwK2g.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/g5w4TvB36r71g8Sjnv1ArjlwK2g.jpg",
+    "seasonsCount": 0,
+    "plot": "Nel 1831, un vecchio tenente diventato investigatore dell'esercito americano viene inviato in missione segreta per scoprire chi abbia ucciso due militari di scorta a un carico d'oro.",
+    "year": "1948",
+    "imdbId": "tt0040835",
+    "genres": [
+      "Western"
+    ]
+  },
+  {
+    "id": 43247,
+    "slug": "il-tredicesimo-e-sempre-giuda",
+    "name": "Il tredicesimo è sempre Giuda",
+    "type": "movie",
+    "score": "5.5",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/3k8OrGaJb3mJyq74g1hDBO7hE6a.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/3k8OrGaJb3mJyq74g1hDBO7hE6a.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "1971",
+    "imdbId": "tt0210466",
+    "genres": [
+      "Western"
+    ]
+  },
+  {
+    "id": 43234,
+    "slug": "il-segno-di-zorro",
+    "name": "Il segno di zorro",
+    "type": "movie",
+    "score": "4.8",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/tKvD7e0DzbmkdoTcuTGKK9iwau2.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/tKvD7e0DzbmkdoTcuTGKK9iwau2.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "1963",
+    "imdbId": "tt0057484",
+    "genres": [
+      "Western",
+      "Avventura"
+    ]
+  },
+  {
+    "id": 43188,
+    "slug": "quel-treno-per-yuma",
+    "name": "Quel treno per Yuma",
+    "type": "movie",
+    "score": "7.6",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/uicpDNe5aPpnYaTJ4XQ5fnVX1Fk.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/uicpDNe5aPpnYaTJ4XQ5fnVX1Fk.jpg",
+    "seasonsCount": 0,
+    "plot": "I casi della vita obbligano un povero contadino a sostituirsi allo sceriffo per scortare un pericoloso bandito verso il forte di Yuma (Arizona, ai confini con California e Messico). Nonostante i risch",
+    "year": "1957",
+    "imdbId": "tt0050086",
+    "genres": [
+      "Western",
+      "Drammatico",
+      "Thriller"
+    ]
+  },
+  {
+    "id": 42843,
+    "slug": "7-cavalleria",
+    "name": "7 cavalleria",
+    "type": "movie",
+    "score": "5.8",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/xv9Qx3Zdk6EOvrLOlejMHxwg3xm.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/xv9Qx3Zdk6EOvrLOlejMHxwg3xm.jpg",
+    "seasonsCount": 0,
+    "plot": "Un ufficiale accusato di codardia si offre volontario per riportare indietro il corpo del generale Custer dopo Little Big Horn.",
+    "year": "1956",
+    "imdbId": "tt0049745",
+    "genres": [
+      "Western"
+    ]
+  },
+  {
+    "id": 42823,
+    "slug": "sole-rosso",
+    "name": "Sole rosso",
+    "type": "movie",
+    "score": "6.8",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/20Yxjyf6IqkJia5D3GQDlyVB0VZ.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/20Yxjyf6IqkJia5D3GQDlyVB0VZ.jpg",
+    "seasonsCount": 0,
+    "plot": "I banditi assaltano il treno dove viaggia l'ambasciatore giapponese che sta andando a Washington, lo uccidono e gli rubano una preziosa spada. Un samurai della scorta per lavare l'onta deve recuperare",
+    "year": "1971",
+    "imdbId": "tt0067770",
+    "genres": [
+      "Western"
+    ]
+  },
+  {
+    "id": 42548,
+    "slug": "duello-al-rio-dargento",
+    "name": "Duello al Rio D'Argento",
+    "type": "movie",
+    "score": "6.4",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/ovLnloXrOOqsl2kWUoj77jInCp.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/ovLnloXrOOqsl2kWUoj77jInCp.jpg",
+    "seasonsCount": 0,
+    "plot": "Lo sceriffo Tirone, in seguito a un incidente, ha perso l'indice della mano destra e non può premere alcun grilletto. Un bandito ne approfitta per sfidarlo e lo sceriffo sarebbe sicuramente ucciso se ",
+    "year": "1952",
+    "imdbId": "tt0044573",
+    "genres": [
+      "Western"
+    ]
+  },
+  {
+    "id": 42341,
+    "slug": "zanna-bianca-e-il-grande-kid",
+    "name": "Zanna Bianca e il grande Kid",
+    "type": "movie",
+    "score": "4.7",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/j5fn0kloHBhMQlm3k1Yqzz8MhgL.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/j5fn0kloHBhMQlm3k1Yqzz8MhgL.jpg",
+    "seasonsCount": 0,
+    "plot": "In un paesino del far west detta legge il potente Mr. Morgan, capace di zittire chiunque con la sua gang di banditi senza scrupoli. Il piccolo Kid, insieme all'intelligentissimo pastore tedesco Zanna ",
+    "year": "1978",
+    "imdbId": "tt0076951",
+    "genres": [
+      "Western",
+      "Avventura"
+    ]
+  },
+  {
+    "id": 42308,
+    "slug": "barquero",
+    "name": "Barquero",
+    "type": "movie",
+    "score": "6.3",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/9RhuskvOkDJNxvZWL7xvHPhMaoa.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/9RhuskvOkDJNxvZWL7xvHPhMaoa.jpg",
+    "seasonsCount": 0,
+    "plot": "Del passato di Travis si sa molto poco. Ora, comunque, lui ha costruito un traghetto su un fiume che divide l'Arizona dal Messico. Quando una banda di fuorilegge vorrebbe utilizzare il traghetto per f",
+    "year": "1970",
+    "imdbId": "tt0065451",
+    "genres": [
+      "Western"
+    ]
+  },
+  {
+    "id": 42209,
+    "slug": "nuove-frontiere",
+    "name": "Nuove frontiere",
+    "type": "movie",
+    "score": "5.2",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/tem8J8Nv2chH37y0F8DXGm8RzLQ.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/tem8J8Nv2chH37y0F8DXGm8RzLQ.jpg",
+    "seasonsCount": 0,
+    "plot": "Un villaggio di allevatori e agricoltori festeggia il 50º anniversario della sua fondazione ma la metropoli poco distante ha bisogno di acqua e si rende necessaria la costruzione di una diga che cance",
+    "year": "1939",
+    "imdbId": "tt0031718",
+    "genres": [
+      "Western"
+    ]
+  },
+  {
+    "id": 41884,
+    "slug": "zanna-bianca",
+    "name": "Zanna Bianca",
+    "type": "movie",
+    "score": "6.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/grNynqw4K4Xr66MrmpfmrjPjzkR.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/grNynqw4K4Xr66MrmpfmrjPjzkR.jpg",
+    "seasonsCount": 0,
+    "plot": "Commissario governativo e scrittore, Scott si reca a Dawson City con il fratello Kurt per documentarsi sui cercatori d'oro nel Klondyke. Viene accompagnato da una guida indiana, Charlie, che porta con",
+    "year": "1973",
+    "imdbId": "tt0069536",
+    "genres": [
+      "Western",
+      "Avventura",
+      "Famiglia"
+    ]
+  },
+  {
+    "id": 41568,
+    "slug": "tombstone",
+    "name": "Tombstone",
+    "type": "movie",
+    "score": "7.8",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/nQj1HXyObIMpyFql11KtwOKgxxP.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/nQj1HXyObIMpyFql11KtwOKgxxP.jpg",
+    "seasonsCount": 0,
+    "plot": "Wyatt Earp, ex sceriffo di Dodge City, si è trasferito con i fratelli Virgil e Morgan a Tombstone dove spadroneggia una banda di fuorilegge denominata \"I Cowboys\". Ben presto si uniscono ai tre anche ",
+    "year": "1993",
+    "imdbId": "tt0108358",
+    "genres": [
+      "Western",
+      "Azione"
+    ]
+  },
+  {
+    "id": 41463,
+    "slug": "notturno-selvaggio",
+    "name": "Notturno selvaggio",
+    "type": "movie",
+    "score": "5.8",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/kZJjXBLPf3McI8k8Ir8FRurBZdU.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/kZJjXBLPf3McI8k8Ir8FRurBZdU.jpg",
+    "seasonsCount": 0,
+    "plot": "Un ladro di bestiame vagabonda tra una città e l'altra tentando di sfuggire alla legge che lo bracca ormai da tempo. Non riesce a rinunciare al furto nonostante la sua mente non riesca a dimenticare u",
+    "year": "1953",
+    "imdbId": "tt0046095",
+    "genres": [
+      "Western"
+    ]
+  },
+  {
+    "id": 41033,
+    "slug": "al-di-la-della-legge",
+    "name": "Al di là della legge",
+    "type": "movie",
+    "score": "6.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/61MFU8IMhFyrEUwno7m1ic5QucP.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/61MFU8IMhFyrEUwno7m1ic5QucP.jpg",
+    "seasonsCount": 0,
+    "plot": "Tre ladri derubano la diligenza che trasporta le paghe dei minatori senza che nessuno si accorga di niente. Anzi, Cudlip, diventa anche amico di Ben Novak il nuovo ingegnere di Silvertown, incaricato ",
+    "year": "1968",
+    "imdbId": "tt0062645",
+    "genres": [
+      "Western"
+    ]
+  },
+  {
+    "id": 40961,
+    "slug": "wyatt-earp",
+    "name": "Wyatt Earp",
+    "type": "movie",
+    "score": "6.7",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/yUxnLz6nN47f38cXK5VtghtOKVz.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/yUxnLz6nN47f38cXK5VtghtOKVz.jpg",
+    "seasonsCount": 0,
+    "plot": "Fin da ragazzo, il giovane Wyatt apprende dal padre Nicholas Earp il rispetto della legge ad ogni costo ed il senso della famiglia. Dapprima emigra coi suoi fratelli (James, Virgil, Morgan e Warren) i",
+    "year": "1994",
+    "imdbId": "tt0111756",
+    "genres": [
+      "Western",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 40799,
+    "slug": "chato",
+    "name": "Chato",
+    "type": "movie",
+    "score": "6.6",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/rEcplN36UmuiOH10tLVaJed8czJ.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/rEcplN36UmuiOH10tLVaJed8czJ.jpg",
+    "seasonsCount": 0,
+    "plot": "Chato è un meticcio Apache che varca la linea che separa due culture, rimanendo fedele alla sua tribù pur subendo il fascino del mondo dell'uomo bianco. Ma quando Chato uccide, per difendersi, un ambi",
+    "year": "1972",
+    "imdbId": "tt0066907",
+    "genres": [
+      "Western"
+    ]
+  },
+  {
+    "id": 40606,
+    "slug": "lamante-indiana",
+    "name": "L'amante indiana",
+    "type": "movie",
+    "score": "7.1",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/cIYfnuu109G87gz4Xdyz88W5EkA.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/cIYfnuu109G87gz4Xdyz88W5EkA.jpg",
+    "seasonsCount": 0,
+    "plot": "Tom Jefford (James Stewart), ex colonizzatore, ha un buon rapporto con i pellerossa, ma per questo motivo è malvisto da molti bianchi. Dopo l'improvviso massacro di un distaccamento di soldati Tom, ch",
+    "year": "1950",
+    "imdbId": "tt0042286",
+    "genres": [
+      "Western",
+      "Drammatico",
+      "Romantico"
+    ]
+  },
+  {
+    "id": 40517,
+    "slug": "il-sogno-di-zorro",
+    "name": "Il sogno di Zorro",
+    "type": "movie",
+    "score": "5.4",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/wA38yXuG5qENhc9PJeNMmZH3fG6.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/wA38yXuG5qENhc9PJeNMmZH3fG6.jpg",
+    "seasonsCount": 0,
+    "plot": "Franco Franchi è Il diligente, sprovveduto (ed effemminato) Paco che, in preda a sonnambulismo, diventa il giustiziere Zorro.\r Questa pellicola del 1975, riprende in chiave comica quella, dello stesso",
+    "year": "1975",
+    "imdbId": "tt0073680",
+    "genres": [
+      "Western",
+      "Commedia"
+    ]
+  },
+  {
+    "id": 40386,
+    "slug": "due-once-di-piombo-il-mio-nome-e-pecos",
+    "name": "Due once di piombo - Il mio nome è Pecos",
+    "type": "movie",
+    "score": "6.1",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/g603486FTkKiHOIxOnA1qjvqvZo.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/g603486FTkKiHOIxOnA1qjvqvZo.jpg",
+    "seasonsCount": 0,
+    "plot": "Il messicano Pecos Martinez assiste all'assalto che Joe Kline e la sua banda portano a Brack, il quale tuttavia riesce a consegnare a Tedder, il padrone del saloon, un barile contenente la refurtiva d",
+    "year": "1966",
+    "imdbId": "tt0060351",
+    "genres": [
+      "Western"
+    ]
+  },
+  {
+    "id": 40324,
+    "slug": "jess-il-bandito",
+    "name": "Jess il bandito",
+    "type": "movie",
+    "score": "7.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/vbiTr82Nfq8GnlcVFLLmc9fdb6l.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/vbiTr82Nfq8GnlcVFLLmc9fdb6l.jpg",
+    "seasonsCount": 0,
+    "plot": "Dopo che gli agenti delle ferrovie hanno sfrattato con la forza la famiglia James dalla loro fattoria di famiglia, Jesse e Frank si danno al banditismo per vendicarsi.",
+    "year": "1939",
+    "imdbId": "tt0031507",
+    "genres": [
+      "Western"
+    ]
+  },
+  {
+    "id": 40153,
+    "slug": "requiem-per-un-gringo",
+    "name": "Requiem per un gringo",
+    "type": "movie",
+    "score": "6.3",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/2mjwSP2vCNNOkveBhG20I1Dvht7.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/2mjwSP2vCNNOkveBhG20I1Dvht7.jpg",
+    "seasonsCount": 0,
+    "plot": "Una banda di desperados, in fuga dopo una rapina, uccide il fratello di un ranchero. Questi giura vendetta. Dà la caccia ai banditi e li fa fuori uno ad uno. Nell'ultima sparatoria gli viene in aiuto ",
+    "year": "1968",
+    "imdbId": "tt0063528",
+    "genres": [
+      "Western"
+    ]
+  },
+  {
+    "id": 40031,
+    "slug": "hostile-territory-il-tempo-e-il-nemico",
+    "name": "Hostile Territory - Il tempo è il nemico",
+    "type": "movie",
+    "score": "5.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/pDYIYpJTPaMf5eUX7KlZ6kTJMV1.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/pDYIYpJTPaMf5eUX7KlZ6kTJMV1.jpg",
+    "seasonsCount": 0,
+    "plot": "Di ritorno dalla Guerra Civile, l'ex prigioniero Jack Calgrove scopre che sua moglie è morta e che i suoi figli, presunti orfani, sono su un treno diretto verso un territorio ostile nel profondo West.",
+    "year": "2022",
+    "imdbId": "tt8859236",
+    "genres": [
+      "Western",
+      "Azione",
+      "Drammatico",
+      "Storico"
+    ]
+  }
+]

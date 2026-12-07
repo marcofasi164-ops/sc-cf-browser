@@ -1,0 +1,23 @@
+{
+  "id": 45180,
+  "slug": "battlestar-galactica",
+  "name": "Battlestar Galactica",
+  "plot": "$34",
+  "type": "tv",
+  "status": "",
+  "score": "8.7",
+  "releaseDate": "2004",
+  "runtime": "",
+  "posterUrl": "",
+  "coverUrl": "",
+  "genres": [
+    "Fantascienza",
+    "Fantasy",
+    "Azione",
+    "Avventura",
+    "Drammatico"
+  ],
+  "episodes": [],
+  "seasonsCount": 0,
+  "imdbId": "tt0407362"
+}

@@ -1,0 +1,525 @@
+[
+  {
+    "id": 45625,
+    "slug": "violent-cop",
+    "name": "Violent Cop",
+    "type": "movie",
+    "score": "7.1",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/vOngj5dKPe6qcFgVhzfeyoNJXAc.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/vOngj5dKPe6qcFgVhzfeyoNJXAc.jpg",
+    "seasonsCount": 0,
+    "plot": "Azuma è un poliziotto sociopatico dai metodi sbrigativi che non esita ad usare violenza per ottenere ciò che vuole, anche fuori dalla vita lavorativa. Durante le indagini su alcuni omicidi legati all'",
+    "year": "1989",
+    "imdbId": "tt0098360",
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Azione",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45551,
+    "slug": "suzane-von-richthofen-o-que-o-tempo-nao-apaga",
+    "name": "Suzane von Richthofen: O Que o Tempo Não Apaga",
+    "type": "movie",
+    "score": "5.2",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/pO3BpFyC9B2fnfByJulxjs3hM4P.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/pO3BpFyC9B2fnfByJulxjs3hM4P.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2026",
+    "imdbId": "tt50817930",
+    "genres": [
+      "Crime",
+      "Documentario"
+    ]
+  },
+  {
+    "id": 45541,
+    "slug": "wsrod-nocnej-ciszy",
+    "name": "Wśród nocnej ciszy",
+    "type": "tv",
+    "score": "7.4",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/qRf44yrp9BkhNLREi2mU3ikx4dG.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/qRf44yrp9BkhNLREi2mU3ikx4dG.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2026",
+    "imdbId": "tt38961437",
+    "genres": [
+      "Crime",
+      "Drammatico",
+      "Mistero"
+    ]
+  },
+  {
+    "id": 45540,
+    "slug": "el-crimen-de-pazos",
+    "name": "El crimen de Pazos",
+    "type": "tv",
+    "score": "6.4",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/pooxlKqgM7NhBHkgt9RjmrY7n2l.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/pooxlKqgM7NhBHkgt9RjmrY7n2l.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2026",
+    "imdbId": "tt38707741",
+    "genres": [
+      "Crime",
+      "Mistero",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45511,
+    "slug": "no-alla-violenza",
+    "name": "No alla violenza",
+    "type": "movie",
+    "score": "6.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/zZYZdGjvvKaKjVm0Z6udnfdpEnr.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/zZYZdGjvvKaKjVm0Z6udnfdpEnr.jpg",
+    "seasonsCount": 0,
+    "plot": "Messina. Il commissario Moretti svolge una serrata lotta alla malavita locale, servendosi talvolta anche di metodi violenti e sbrigativi pur di opporsi alla criminalità dilagante. Nel corso di una fug",
+    "year": "1977",
+    "imdbId": "tt0195097",
+    "genres": [
+      "Crime"
+    ]
+  },
+  {
+    "id": 45504,
+    "slug": "un-detective",
+    "name": "Un detective",
+    "type": "movie",
+    "score": "5.9",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/zZMB0rzRjB7KbUfgtSHbllRcVio.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/zZMB0rzRjB7KbUfgtSHbllRcVio.jpg",
+    "seasonsCount": 0,
+    "plot": "Un poliziotto, incaricato da un ricco avvocato di indagare su un discografico, ne ritrova il corpo. La foto di una donna nuda lo spinge a orientare le indagini sulle conoscenze femminili del defunto: ",
+    "year": "1969",
+    "imdbId": "tt0066030",
+    "genres": [
+      "Crime",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45493,
+    "slug": "poliziotto-solitudine-e-rabbia",
+    "name": "Poliziotto, solitudine e rabbia",
+    "type": "movie",
+    "score": "5.8",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/udnrJSeUsMlETmnHLrIqzqIivvM.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/udnrJSeUsMlETmnHLrIqzqIivvM.jpg",
+    "seasonsCount": 0,
+    "plot": "Dopo l'uccisione, da parte di una organizzazione mafiosa, di due industriali in visita in Italia, a Venezia, un ex poliziotto di nome Nicola Rossi detto Nick (che ha lasciato la polizia dopo la morte ",
+    "year": "1980",
+    "imdbId": "tt0079735",
+    "genres": [
+      "Crime",
+      "Azione"
+    ]
+  },
+  {
+    "id": 45415,
+    "slug": "nocturne",
+    "name": "Nocturne",
+    "type": "tv",
+    "score": "7.4",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/v3lygwSQZHw9IGGQvbeZeNYHspp.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/v3lygwSQZHw9IGGQvbeZeNYHspp.jpg",
+    "seasonsCount": 0,
+    "plot": "Quando una vittima del famigerato serial killer Jurek Walter viene ritrovata viva, il detective Jonah Lynn affronta una corsa contro il tempo per trovare l'unica persona ancora dispersa, mentre la sua",
+    "year": "2026",
+    "imdbId": "tt26598805",
+    "genres": [
+      "Crime",
+      "Drammatico",
+      "Mistero"
+    ]
+  },
+  {
+    "id": 45401,
+    "slug": "face",
+    "name": "Face",
+    "type": "movie",
+    "score": "6.6",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/egPYnvwTRTzoEAQ7zC6mRzOfFcW.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/egPYnvwTRTzoEAQ7zC6mRzOfFcW.jpg",
+    "seasonsCount": 0,
+    "plot": "A Londra, una rapina apparentemente semplice trasforma un gruppo di criminali in vittime di tradimenti e tensioni interne. Tra ambizione e colpa, le loro scelte cambieranno per sempre le loro vite.",
+    "year": "1997",
+    "imdbId": "tt0119092",
+    "genres": [
+      "Crime",
+      "Drammatico",
+      "Thriller"
+    ]
+  },
+  {
+    "id": 45336,
+    "slug": "napoli-serenata-calibro-9",
+    "name": "Napoli... Serenata Calibro 9",
+    "type": "movie",
+    "score": "5.6",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/rMHDjUNaxXiWRkk6f55sE7n9coI.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/rMHDjUNaxXiWRkk6f55sE7n9coI.jpg",
+    "seasonsCount": 0,
+    "plot": "Don Salvatore Savastano, boss del contrabbando di sigarette, perde la moglie e l'unico figlio, uccisi da quattro rapinatori mascherati mentre la famiglia, riunita in un ristorante, festeggiava la Prim",
+    "year": "1978",
+    "imdbId": "tt0077974",
+    "genres": [
+      "Crime"
+    ]
+  },
+  {
+    "id": 45314,
+    "slug": "in-salute-e-in-malattia",
+    "name": "In salute e in malattia",
+    "type": "movie",
+    "score": "4.8",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/3n9Os1kevuq4MTyYmfB7daofq0a.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/3n9Os1kevuq4MTyYmfB7daofq0a.jpg",
+    "seasonsCount": 0,
+    "plot": "La pasticcera Helena avvelena gli uomini che non soddisfano i suoi standard elevati. Il suo fidanzato Charlie non ha nulla di cui preoccuparsi, almeno fino a quando sua sorella Becca non diventa sospe",
+    "year": "2017",
+    "imdbId": "tt7557686",
+    "genres": [
+      "Crime",
+      "Drammatico",
+      "Tv Show"
+    ]
+  },
+  {
+    "id": 45308,
+    "slug": "edwin-boyd-citizen-gangster",
+    "name": "Edwin Boyd: Citizen Gangster",
+    "type": "movie",
+    "score": "6.1",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/hTY0Wst8Gwm8tfVjw4J24i0L28q.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/hTY0Wst8Gwm8tfVjw4J24i0L28q.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2011",
+    "imdbId": "tt1709654",
+    "genres": [
+      "Crime",
+      "Drammatico",
+      "Storico"
+    ]
+  },
+  {
+    "id": 45254,
+    "slug": "gandhari",
+    "name": "Gandhari",
+    "type": "movie",
+    "score": "5.4",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/cHmQdCvhgUGlHulUpgNdMPiUU8G.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/cHmQdCvhgUGlHulUpgNdMPiUU8G.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "1993",
+    "imdbId": "tt0353478",
+    "genres": [
+      "Crime",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45250,
+    "slug": "nove-regine",
+    "name": "Nove regine",
+    "type": "movie",
+    "score": "7.9",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/p2Ih29W5hv7Gh9l0IoxsqZrxOhm.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/p2Ih29W5hv7Gh9l0IoxsqZrxOhm.jpg",
+    "seasonsCount": 0,
+    "plot": "Marcos e Juan, due piccoli truffatori, si conoscono per caso quando il primo salva il secondo durante un maldestro tentativo di truffa in un negozio. Divengono soci in affari e quando vengono incarica",
+    "year": "2000",
+    "imdbId": "tt0247586",
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45240,
+    "slug": "un-uomo-una-citta",
+    "name": "Un uomo, una città",
+    "type": "movie",
+    "score": "6.1",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/tuJLfRTNzjpOT9MMSRuJ3q5RBTo.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/tuJLfRTNzjpOT9MMSRuJ3q5RBTo.jpg",
+    "seasonsCount": 0,
+    "plot": "Il capo della Squadra Mobile di Torino è un uomo buono e comprensivo. I suoi superiori però lo trasferiscono quando egli scopre un losco giro di droga e prostituzione in cui è coinvolta la Torino bene",
+    "year": "1974",
+    "imdbId": "tt0139691",
+    "genres": [
+      "Crime",
+      "Thriller"
+    ]
+  },
+  {
+    "id": 45181,
+    "slug": "pablo-escobar-el-patron-del-mal",
+    "name": "Pablo Escobar: El Patrón del Mal",
+    "type": "tv",
+    "score": "8.4",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/5u02bo70uzUFpEV9Pd0lFkLA9Es.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/5u02bo70uzUFpEV9Pd0lFkLA9Es.jpg",
+    "seasonsCount": 0,
+    "plot": "Pablo è un uomo con un talento naturale per gli affari. All'inizio della sua vita, Pablo viene introdotto nel business della cocaina e nel potere che ne deriva. Una giovane vita criminale porta Pablo ",
+    "year": "2012",
+    "imdbId": "tt2187850",
+    "genres": [
+      "Crime",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45179,
+    "slug": "the-manipulated",
+    "name": "The Manipulated",
+    "type": "tv",
+    "score": "7.7",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/nOj4nsomFyAVJgpp68L0xq3cREc.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/nOj4nsomFyAVJgpp68L0xq3cREc.jpg",
+    "seasonsCount": 0,
+    "plot": "La vita ordinaria di Taejoong va a pezzi quando viene incastrato e imprigionato per un orrendo crimine. Avendo scoperto che il tutto è stato orchestrato da Yohan, intraprende una rocambolesca missione",
+    "year": "2025",
+    "imdbId": "tt36188448",
+    "genres": [
+      "Crime",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45155,
+    "slug": "kartavya",
+    "name": "Kartavya",
+    "type": "movie",
+    "score": "5.4",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/gdIR2t25DyfHUcjtO8tNbzmygQj.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/gdIR2t25DyfHUcjtO8tNbzmygQj.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2026",
+    "imdbId": "tt39664733",
+    "genres": [
+      "Crime",
+      "Drammatico",
+      "Thriller",
+      "Sub-ITA"
+    ]
+  },
+  {
+    "id": 45142,
+    "slug": "la-casa-dei-giochi",
+    "name": "La casa dei giochi",
+    "type": "movie",
+    "score": "7.2",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/9Gq68hMqW2MuDzHap0E3sZGMDQQ.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/9Gq68hMqW2MuDzHap0E3sZGMDQQ.jpg",
+    "seasonsCount": 0,
+    "plot": "Una psichiatra, per aiutare un paziente, compromesso con alcuni giocatori professionisti, entra in contatto con questi ultimi. Il loro capo, un autentico equilibrista del gioco d'azzardo e della truff",
+    "year": "1987",
+    "imdbId": "tt0093223",
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45122,
+    "slug": "delitto-nel-jura",
+    "name": "Delitto nel Jura",
+    "type": "movie",
+    "score": "6.3",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/6FPHqjJOXesNbdGFlrFGfp4jPAG.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/6FPHqjJOXesNbdGFlrFGfp4jPAG.jpg",
+    "seasonsCount": 0,
+    "plot": "Anna Buisson, 44 anni, capitano della gendarmeria a Moirans nel Jura, indaga sulla morte di Rose Tournaut, una guaritrice trovata morta in casa e ricoperta di petali bianchi. Petali che sono la firma ",
+    "year": "2019",
+    "imdbId": "tt10770930",
+    "genres": [
+      "Crime"
+    ]
+  },
+  {
+    "id": 45029,
+    "slug": "the-torment",
+    "name": "The Torment",
+    "type": "tv",
+    "score": "6.2",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/6crqt1vLWMyfXS1oKfGBM8aFyXg.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/6crqt1vLWMyfXS1oKfGBM8aFyXg.jpg",
+    "seasonsCount": 0,
+    "plot": "Kama torna al suo paese natale e si ritrova immischiata in un vecchio caso. Segreti, passioni e crimini: il passato non tace mai.",
+    "year": "2026",
+    "imdbId": "tt47816221",
+    "genres": [
+      "Crime",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 44924,
+    "slug": "apocalipsis-sexual",
+    "name": "Apocalipsis sexual",
+    "type": "movie",
+    "score": "4.5",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/vaLCfkhqFLMk1P81o6dWkrBkBIh.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/vaLCfkhqFLMk1P81o6dWkrBkBIh.jpg",
+    "seasonsCount": 0,
+    "plot": "Una banda di pervertiti depravati rapisce una giovane ereditiera e le inizia ai piaceri della decadenza sessuale.",
+    "year": "1982",
+    "imdbId": "tt0083573",
+    "genres": [
+      "Crime",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 44896,
+    "slug": "tuner-laccordatore",
+    "name": "Tuner - L’accordatore",
+    "type": "movie",
+    "score": "7.2",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/zs3MvBkmM6ccC1Fpfc0faBbRwb9.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/zs3MvBkmM6ccC1Fpfc0faBbRwb9.jpg",
+    "seasonsCount": 0,
+    "plot": "Niki è un ex bambino prodigio del pianoforte con un dono rarissimo: un udito assoluto capace di cogliere ogni vibrazione, ogni micro–suono nascosto nel mondo. Un talento straordinario, ma anche una co",
+    "year": "2026",
+    "imdbId": "tt33296751",
+    "genres": [
+      "Crime",
+      "Drammatico",
+      "Thriller"
+    ]
+  },
+  {
+    "id": 44884,
+    "slug": "route-187",
+    "name": "Route 187",
+    "type": "tv",
+    "score": "4.3",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/yfP9A3IaKE00U1ap1y7wAoZRzeC.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/yfP9A3IaKE00U1ap1y7wAoZRzeC.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2026",
+    "imdbId": "tt32132697",
+    "genres": [
+      "Crime",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 44837,
+    "slug": "cooper-fry",
+    "name": "Cooper & Fry",
+    "type": "tv",
+    "score": "6.9",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/frDntanA2DMcNppQYBY5NfHmMM2.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/frDntanA2DMcNppQYBY5NfHmMM2.jpg",
+    "seasonsCount": 0,
+    "plot": "Ambientata nel misterioso scenario del Peak District, la serie segue due giovani detective agli antipodi: l'affabile Ben Cooper, del posto, e la riservata Diane Fry, appena arrivata. Costretti a colla",
+    "year": "2025",
+    "imdbId": "tt38856763",
+    "genres": [
+      "Crime",
+      "Drammatico",
+      "Mistero"
+    ]
+  },
+  {
+    "id": 44817,
+    "slug": "made-in-korea",
+    "name": "Made in Korea",
+    "type": "tv",
+    "score": "7.2",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/2yEXTvaCPUe9In5MZJBLFwiq0NL.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/2yEXTvaCPUe9In5MZJBLFwiq0NL.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2025",
+    "imdbId": "tt33298903",
+    "genres": [
+      "Crime",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 44814,
+    "slug": "last-seen",
+    "name": "Last Seen",
+    "type": "tv",
+    "score": "7.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/1Hfzson9qIWnTn6fkIXwkwUuUAr.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/1Hfzson9qIWnTn6fkIXwkwUuUAr.jpg",
+    "seasonsCount": 0,
+    "plot": "Quando Ian Ridley, operatore del pronto intervento, riceve una chiamata concitata da un’adolescente che pensa possa essere sua figlia, scomparsa da tempo, non si ferma davanti a nulla pur di ritrovarl",
+    "year": "2026",
+    "imdbId": "tt6037988",
+    "genres": [
+      "Crime",
+      "Drammatico",
+      "Mistero"
+    ]
+  },
+  {
+    "id": 44769,
+    "slug": "cia",
+    "name": "CIA",
+    "type": "tv",
+    "score": "6.3",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/8XbgWv137Umc8resTDeWh9ff7Y0.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/8XbgWv137Umc8resTDeWh9ff7Y0.jpg",
+    "seasonsCount": 0,
+    "plot": "Alla stazione CIA di New York, l'irriverente agente della CIA Colin Glass e il rigoroso federale Bill Goodman sono costretti a fare squadra. Diversi per metodo e carattere, devono prevenire minacce su",
+    "year": "2026",
+    "imdbId": "tt35515227",
+    "genres": [
+      "Crime",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 44744,
+    "slug": "blood-and-water",
+    "name": "Blood and Water",
+    "type": "tv",
+    "score": "5.5",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/rIRxx5L5dVzsGQVtyyWe7OQLSp6.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/rIRxx5L5dVzsGQVtyyWe7OQLSp6.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2015",
+    "imdbId": "tt4474750",
+    "genres": [
+      "Crime",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 44743,
+    "slug": "river",
+    "name": "River",
+    "type": "tv",
+    "score": "7.9",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/fhiVcu9RA3MEVQtMowwQUsHJfJR.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/fhiVcu9RA3MEVQtMowwQUsHJfJR.jpg",
+    "seasonsCount": 0,
+    "plot": "River è una mini-serie british di genere drammatico. Il Detective è ossessionato dalle visioni della sua collega recentemente assassinata, la Detective Jackie ‘Stevie’ Stevenson. Egli prosegue nel suo",
+    "year": "2015",
+    "imdbId": "tt4258440",
+    "genres": [
+      "Crime",
+      "Drammatico",
+      "Mistero"
+    ]
+  }
+]

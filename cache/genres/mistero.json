@@ -1,0 +1,538 @@
+[
+  {
+    "id": 45717,
+    "slug": "tommy-tuppence",
+    "name": "Tommy & Tuppence",
+    "type": "tv",
+    "score": "6.4",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/tlCoEJebKoJMMU8K0kaI2Gh7x7E.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/tlCoEJebKoJMMU8K0kaI2Gh7x7E.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2026",
+    "imdbId": "tt37332908",
+    "genres": [
+      "Mistero"
+    ]
+  },
+  {
+    "id": 45578,
+    "slug": "concerto-per-pistola-solista",
+    "name": "Concerto per pistola solista",
+    "type": "movie",
+    "score": "6.1",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/qx4R1QDI1G2eySNh2VeG1VaoqaO.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/qx4R1QDI1G2eySNh2VeG1VaoqaO.jpg",
+    "seasonsCount": 0,
+    "plot": "Alla morte di un ricchissimo duca inglese, i parenti di questi giungono nell'avito castello per assistere all'apertura del testamento, in cui tutti sperano per risolvere i problemi finanziari dovuti a",
+    "year": "1970",
+    "imdbId": "tt0065568",
+    "genres": [
+      "Mistero",
+      "Thriller",
+      "Crime"
+    ]
+  },
+  {
+    "id": 45562,
+    "slug": "the-batman-part-ii",
+    "name": "The Batman: Part II",
+    "type": "movie",
+    "score": "0.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/r5fl4aMsmTjgc8DdDqQaM84roWp.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/r5fl4aMsmTjgc8DdDqQaM84roWp.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2028",
+    "imdbId": "tt19850008",
+    "genres": [
+      "Mistero",
+      "Drammatico",
+      "Crime"
+    ]
+  },
+  {
+    "id": 45426,
+    "slug": "verity",
+    "name": "Verity",
+    "type": "movie",
+    "score": "6.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/rgAb0DMNj3ourou8a0VS3InViuE.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/rgAb0DMNj3ourou8a0VS3InViuE.jpg",
+    "seasonsCount": 0,
+    "plot": "Lowen Ashleigh (Dakota Johnson), una scrittrice in difficoltà, si trasferisce nella remota tenuta dei Crawford per fare da ghostwriter alla celebre autrice Verity Crawford (Anne Hathaway). Dopo aver s",
+    "year": "2026",
+    "imdbId": "tt32261958",
+    "genres": [
+      "Mistero",
+      "Thriller"
+    ]
+  },
+  {
+    "id": 45416,
+    "slug": "obsess",
+    "name": "Obsess",
+    "type": "tv",
+    "score": "4.6",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/evZ32lniPdFD2US6McKn0Rj5dG8.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/evZ32lniPdFD2US6McKn0Rj5dG8.jpg",
+    "seasonsCount": 0,
+    "plot": "Un uomo torna in Kuwait per piangere la morte del padre e si ritrova inconsapevolmente invischiato in una relazione ossessiva e maledetta.",
+    "year": "2026",
+    "imdbId": "tt36838527",
+    "genres": [
+      "Mistero"
+    ]
+  },
+  {
+    "id": 45413,
+    "slug": "dead-end-job",
+    "name": "Dead-End Job",
+    "type": "tv",
+    "score": "6.9",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/vrDDqk9PAkIs0PQAbW5G0yhPVS3.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/vrDDqk9PAkIs0PQAbW5G0yhPVS3.jpg",
+    "seasonsCount": 0,
+    "plot": "Un giovane sommerso dai debiti riceve da un'agenzia di collocamento misteriosa allettanti lavori part time, ma la sua corsa al denaro si trasforma in un incubo.",
+    "year": "2026",
+    "imdbId": "tt36458668",
+    "genres": [
+      "Mistero",
+      "Fantascienza",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": 45367,
+    "slug": "istantanea-per-un-delitto",
+    "name": "Istantanea per un delitto",
+    "type": "movie",
+    "score": "4.8",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/grgo1jHlE72pEZqW74kAruRZjA0.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/grgo1jHlE72pEZqW74kAruRZjA0.jpg",
+    "seasonsCount": 0,
+    "plot": "Luca, amante delle donne e della bella vita, non accetta che Mirna, sua amante fissa, voglia lasciarlo: per tenerla legata a sé la ricatta minacciando di diffondere un video che la ritrae mentre acqui",
+    "year": "1975",
+    "imdbId": "tt1196645",
+    "genres": [
+      "Mistero",
+      "Thriller"
+    ]
+  },
+  {
+    "id": 45330,
+    "slug": "baby-do-die-do",
+    "name": "Baby Do Die Do",
+    "type": "movie",
+    "score": "5.9",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/jvfqp6gMlvHODYnBXoogqRyIs0k.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/jvfqp6gMlvHODYnBXoogqRyIs0k.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2026",
+    "imdbId": "tt37544992",
+    "genres": [
+      "Mistero",
+      "Thriller",
+      "Crime",
+      "Azione"
+    ]
+  },
+  {
+    "id": 45295,
+    "slug": "i-misteri-di-aurora-teagarden-taglia-cuci-e-uccidi",
+    "name": "I misteri di Aurora Teagarden - Taglia, cuci e uccidi",
+    "type": "movie",
+    "score": "6.8",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/rGDaMV6ow7Tz4FfDV8dWAJVhUzu.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/rGDaMV6ow7Tz4FfDV8dWAJVhUzu.jpg",
+    "seasonsCount": 0,
+    "plot": "Un'amica d'infanzia di Aurora Teagarden, Poppy Wilson, è tornata a Lawrenceton per iniziare la sua nuova attività di ricamo. Ma non tutti sono contenti del successo di Poppy finché un giorno viene ucc",
+    "year": "2018",
+    "imdbId": "tt8116002",
+    "genres": [
+      "Mistero",
+      "Crime",
+      "Drammatico",
+      "Tv Show"
+    ]
+  },
+  {
+    "id": 45258,
+    "slug": "il-commissario",
+    "name": "Il commissario",
+    "type": "movie",
+    "score": "6.8",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/1PLx9OWz1uHuUQIjpku97JZdyoK.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/1PLx9OWz1uHuUQIjpku97JZdyoK.jpg",
+    "seasonsCount": 0,
+    "plot": "Il giovane commissario Lombardozzi è stato incaricato di seguire l'indagine sulla morte di un noto uomo politico, il professor Di Pietro. Nonostante gli imbarazzi della famiglia e l'opposizione dei su",
+    "year": "1962",
+    "imdbId": "tt0055861",
+    "genres": [
+      "Mistero",
+      "Commedia"
+    ]
+  },
+  {
+    "id": 45242,
+    "slug": "paolo",
+    "name": "Paolo",
+    "type": "tv",
+    "score": "7.2",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/5arYNSnKiCWxdwdrzjvP5vokPkV.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/5arYNSnKiCWxdwdrzjvP5vokPkV.jpg",
+    "seasonsCount": 0,
+    "plot": "Un thriller elettrizzante sull’inquietante intrusione di Paolo nella vita di Téophane, un giovane politico in ascesa.",
+    "year": "2026",
+    "imdbId": "tt40407840",
+    "genres": [
+      "Mistero",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45217,
+    "slug": "death-valley",
+    "name": "Death Valley",
+    "type": "tv",
+    "score": "7.1",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/vFRBR439sIshJenXDM0TqxyULyl.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/vFRBR439sIshJenXDM0TqxyULyl.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2025",
+    "imdbId": "tt32409123",
+    "genres": [
+      "Mistero",
+      "Drammatico",
+      "Commedia"
+    ]
+  },
+  {
+    "id": 45205,
+    "slug": "crystal-lake",
+    "name": "Crystal Lake",
+    "type": "tv",
+    "score": "7.5",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/iFZd7n9ARPxLLg0BJ5jXGKk0lQG.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/iFZd7n9ARPxLLg0BJ5jXGKk0lQG.jpg",
+    "seasonsCount": 0,
+    "plot": "Crystal Lake racconta la storia di Pamela Voorhees, una madre single che non riesce a superare il dolore per la tragica morte del figlio Jason, annegato nel lago della cittadina quasi un anno prima. Q",
+    "year": "2026",
+    "imdbId": "tt23148340",
+    "genres": [
+      "Mistero",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45200,
+    "slug": "strung",
+    "name": "Strung",
+    "type": "movie",
+    "score": "5.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/lWdpUOhnJ8uWWO1G1vbyUsCliov.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/lWdpUOhnJ8uWWO1G1vbyUsCliov.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2026",
+    "imdbId": "tt15532464",
+    "genres": [
+      "Mistero",
+      "Thriller",
+      "Musicale"
+    ]
+  },
+  {
+    "id": 45169,
+    "slug": "i-misteri-di-aurora-teagarden-tre-camere-e-un-corpo",
+    "name": "I misteri di Aurora Teagarden - Tre camere e un corpo",
+    "type": "movie",
+    "score": "6.8",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/8SViY7rc5wlvNo52IItEjny7yWj.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/8SViY7rc5wlvNo52IItEjny7yWj.jpg",
+    "seasonsCount": 0,
+    "plot": "Mentre Aurora \"Roe\" Teagarden cerca il suo pezzo di sogno americano, decide di testare le acque degli affari di famiglia: le vendite immobiliari. L'unico problema è che c'è un cadavere nella prima cas",
+    "year": "2016",
+    "imdbId": "tt5790274",
+    "genres": [
+      "Mistero",
+      "Tv Show",
+      "Crime",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45166,
+    "slug": "i-misteri-di-aurora-teagarden-odio-mortale",
+    "name": "I misteri di Aurora Teagarden - Odio mortale",
+    "type": "movie",
+    "score": "6.8",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/zS7els9uOpF7nG47aVJvhmF0MeC.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/zS7els9uOpF7nG47aVJvhmF0MeC.jpg",
+    "seasonsCount": 0,
+    "plot": "La bibliotecaria e appassionata di crimini reali Aurora \"Roe\" Teagarden non ha mai amato il sergente Jack Burns, ma non ha mai voluto vederlo morto. Quando il suo corpo viene trovato fuori dalla casa ",
+    "year": "2017",
+    "imdbId": "tt6543048",
+    "genres": [
+      "Mistero",
+      "Tv Show",
+      "Crime",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45152,
+    "slug": "i-misteri-di-aurora-teagarden-lultima-scena",
+    "name": "I misteri di Aurora Teagarden - L'ultima scena",
+    "type": "movie",
+    "score": "6.8",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/bkNm43jTxBuv46SKUOtIS5enFpA.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/bkNm43jTxBuv46SKUOtIS5enFpA.jpg",
+    "seasonsCount": 0,
+    "plot": "Una troupe cinematografica di Hollywood arriva nella città di Lawrenceton per la realizzazione di un film basato su un libro scritto da Robin Crusoe, un tempo fidanzato di Aurora Teagardem. Tuttavia, ",
+    "year": "2018",
+    "imdbId": "tt7768286",
+    "genres": [
+      "Mistero",
+      "Tv Show",
+      "Crime",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45143,
+    "slug": "i-misteri-di-aurora-teagarden-il-teatro-del-mistero",
+    "name": "I misteri di Aurora Teagarden - Il teatro del mistero",
+    "type": "movie",
+    "score": "7.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/wIJ9u8pL2Pi7bAfDto4mLTy9i9.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/wIJ9u8pL2Pi7bAfDto4mLTy9i9.jpg",
+    "seasonsCount": 0,
+    "plot": "Ad un raduno di appassionati di gialli e true crime, il nipote di Aurora Teagarden, Phillip, viene accusato di omicidio quando un blackout imprevisto sul palco durante lo spettacolo in cui sta recitan",
+    "year": "2019",
+    "imdbId": "tt9759872",
+    "genres": [
+      "Mistero",
+      "Tv Show",
+      "Thriller",
+      "Crime"
+    ]
+  },
+  {
+    "id": 45126,
+    "slug": "i-misteri-di-aurora-teagarden-casa-julius",
+    "name": "I misteri di Aurora Teagarden - Casa Julius",
+    "type": "movie",
+    "score": "6.9",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/oOxKJnDzkTFtEq9Skz15V0lk9nD.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/oOxKJnDzkTFtEq9Skz15V0lk9nD.jpg",
+    "seasonsCount": 0,
+    "plot": "Aurora Teagarden è una giovane e bella bibliotecaria con la passione di risolvere gli omicidi. Dopo un'estenuante ricerca della casa perfetta, Aurora acquista finalmente la casa dei suoi sogni, ignara",
+    "year": "2016",
+    "imdbId": "tt5931726",
+    "genres": [
+      "Mistero",
+      "Tv Show",
+      "Crime",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45084,
+    "slug": "i-misteri-di-aurora-teagarden-un-fagottino-pieno-di-guai",
+    "name": "I misteri di Aurora Teagarden - Un fagottino pieno di guai",
+    "type": "movie",
+    "score": "6.7",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/ghXwaLsoB5ThtqGCLlKKIf5MAsa.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/ghXwaLsoB5ThtqGCLlKKIf5MAsa.jpg",
+    "seasonsCount": 0,
+    "plot": "Aurora Teagarden e il suo fidanzato Martin sono entusiasti quando ricevono una visita inaspettata da sua nipote e il suo nuovo bambino. La loro eccitazione è di breve durata quando la nipote scompare ",
+    "year": "2017",
+    "imdbId": "tt6760562",
+    "genres": [
+      "Mistero",
+      "Tv Show",
+      "Drammatico",
+      "Crime"
+    ]
+  },
+  {
+    "id": 45073,
+    "slug": "viale-dei-delitti",
+    "name": "Viale dei delitti",
+    "type": "movie",
+    "score": "4.3",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/bZxjY9lPtKeNxBeFkBTTaSQbtoA.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/bZxjY9lPtKeNxBeFkBTTaSQbtoA.jpg",
+    "seasonsCount": 0,
+    "plot": "In una cittadina di provincia scoppia lo scandalo quando viene a galla la relazione fra la moglie dello sceriffo e il marito di un'infermiera. Poco dopo, i due vengono assassinati: dieci anni più tard",
+    "year": "2000",
+    "imdbId": "tt0187251",
+    "genres": [
+      "Mistero",
+      "Horror"
+    ]
+  },
+  {
+    "id": 45063,
+    "slug": "i-misteri-di-aurora-teagarden-uneredita-per-cui-morire",
+    "name": "I misteri di Aurora Teagarden - Un'eredità per cui morire",
+    "type": "movie",
+    "score": "7.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/nYkEw4fXfZnusQpR83k8GS8wBLH.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/nYkEw4fXfZnusQpR83k8GS8wBLH.jpg",
+    "seasonsCount": 0,
+    "plot": "Una matriarca viene avvelenata durante un ricevimento di nozze di famiglia e Aurora Teagarden giura di andare a fondo del crimine, soprattutto quando sua madre, un'amica della donna morta, sta per ere",
+    "year": "2019",
+    "imdbId": "tt9703326",
+    "genres": [
+      "Mistero",
+      "Tv Show",
+      "Crime"
+    ]
+  },
+  {
+    "id": 45035,
+    "slug": "dead-at-17",
+    "name": "Dead at 17",
+    "type": "movie",
+    "score": "4.7",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/g3925jQJNzc6PyraggwU1asqz8E.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/g3925jQJNzc6PyraggwU1asqz8E.jpg",
+    "seasonsCount": 0,
+    "plot": "Jason è uno studente diciassettenne che conduce una vita apparentemente tranquilla con la madre Alyssa e la sorella Danielle. La serenità della vita familiare viene interrotta quando Jason decide di p",
+    "year": "2008",
+    "imdbId": "tt1153103",
+    "genres": [
+      "Mistero",
+      "Thriller",
+      "Crime",
+      "Tv Show"
+    ]
+  },
+  {
+    "id": 45020,
+    "slug": "carrie",
+    "name": "Carrie",
+    "type": "tv",
+    "score": "7.8",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/eXjk4W4robXs7l1YXwaXMv4f2qb.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/eXjk4W4robXs7l1YXwaXMv4f2qb.jpg",
+    "seasonsCount": 0,
+    "plot": "Carrie, dopo l'improvvisa morte del padre che la catapulta nella dura realtà della scuola pubblica, si ritrova a dover affrontare uno scandaloso episodio di bullismo virale che sconvolge la sua comuni",
+    "year": "2026",
+    "imdbId": "tt11540908",
+    "genres": [
+      "Mistero",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45018,
+    "slug": "coven-academy-laccademia-delle-streghe",
+    "name": "Coven Academy - L'accademia delle streghe",
+    "type": "tv",
+    "score": "6.2",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/or0SrEUFNen7xHo2cUCEu8QdZPc.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/or0SrEUFNen7xHo2cUCEu8QdZPc.jpg",
+    "seasonsCount": 0,
+    "plot": "La storia segue un trio di streghe adolescenti e un gruppo di stregoni loro coetanei, alle prese con l'apprendimento della magia e con antichi conflitti sovrannaturali che minacciano la città. In ques",
+    "year": "2026",
+    "imdbId": "tt36064406",
+    "genres": [
+      "Mistero",
+      "Drammatico",
+      "Fantascienza",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": 44946,
+    "slug": "signal-one-primo-contatto",
+    "name": "Signal One - Primo contatto",
+    "type": "movie",
+    "score": "5.6",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/hYAGvB1GwmkjwWg8Z2ORz96uHlj.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/hYAGvB1GwmkjwWg8Z2ORz96uHlj.jpg",
+    "seasonsCount": 0,
+    "plot": "La storia di uno scienziato informatico che viene reclutato da un miliardario della tecnologia per lavorare a un progetto che potrebbe cambiare il posto dell'umanità nell'universo.",
+    "year": "2026",
+    "imdbId": "tt21109170",
+    "genres": [
+      "Mistero",
+      "Fantascienza"
+    ]
+  },
+  {
+    "id": 44880,
+    "slug": "city-of-blood",
+    "name": "City of Blood",
+    "type": "tv",
+    "score": "4.9",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/Njr0Rlb4CobAfrGE8NVffYDGqx.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/Njr0Rlb4CobAfrGE8NVffYDGqx.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2026",
+    "imdbId": "tt32642114",
+    "genres": [
+      "Mistero"
+    ]
+  },
+  {
+    "id": 44860,
+    "slug": "omicidi-a-mystery-island-fino-allultimo-respiro",
+    "name": "Omicidi a Mystery Island - Fino all'ultimo respiro",
+    "type": "movie",
+    "score": "6.1",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/xynf6bJILTN3UzLRBbKAklVf056.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/xynf6bJILTN3UzLRBbKAklVf056.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2025",
+    "imdbId": "tt36415104",
+    "genres": [
+      "Mistero",
+      "Avventura",
+      "Tv Show"
+    ]
+  },
+  {
+    "id": 44859,
+    "slug": "omicidi-a-mystery-island-enigma-mortale",
+    "name": "Omicidi a Mystery Island - Enigma mortale",
+    "type": "movie",
+    "score": "6.4",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/60ibx0fyvx5gKjN4cqmMA0iwOpB.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/60ibx0fyvx5gKjN4cqmMA0iwOpB.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2025",
+    "imdbId": "tt36415198",
+    "genres": [
+      "Mistero",
+      "Avventura",
+      "Crime"
+    ]
+  },
+  {
+    "id": 44786,
+    "slug": "voci-nella-notte",
+    "name": "Voci nella notte",
+    "type": "movie",
+    "score": "5.1",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/ydIl0hx7wrQPZXBzLf0gQ1zzeS.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/ydIl0hx7wrQPZXBzLf0gQ1zzeS.jpg",
+    "seasonsCount": 0,
+    "plot": "Con grande forza di volontà, Shelby Naylor sta portando avanti un difficile percorso di recupero psicofisico, dopo essere scampata a un terribile incidente motociclistico nel quale suo marito ha purtr",
+    "year": "2003",
+    "imdbId": "tt0368895",
+    "genres": [
+      "Mistero",
+      "Thriller",
+      "Tv Show"
+    ]
+  }
+]

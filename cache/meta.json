@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-07T22:41:04.200Z",
-  "totalTitles": 0,
-  "totalDetails": 0,
-  "genres": []
+  "updatedAt": "2026-12-07T23:13:27.733Z",
+  "totalTitles": 451,
+  "totalDetails": 40,
+  "genres": [
+    "Animazione",
+    "Avventura",
+    "Azione",
+    "Commedia",
+    "Crime",
+    "Documentario",
+    "Drammatico",
+    "Famiglia",
+    "Fantascienza",
+    "Fantasy",
+    "Guerra",
+    "Horror",
+    "Mistero",
+    "Musica",
+    "Reality",
+    "Romance",
+    "Sci-Fi",
+    "Storia",
+    "Thriller",
+    "Western"
+  ]
 }

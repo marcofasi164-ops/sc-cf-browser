@@ -34,7 +34,7 @@ RUN npm install --omit=dev && npm cache clean --force
 COPY server.mjs start.sh ./
 RUN chmod +x start.sh
 
-ENV PORT=3001
-EXPOSE 3001
+ENV PORT=7860
+EXPOSE 7860
 
 CMD ["bash", "start.sh"]

@@ -1,0 +1,70 @@
+name: SC Cache Update
+
+on:
+  schedule:
+    # Every 30 minutes
+    - cron: '*/30 * * * *'
+  workflow_dispatch: # Manual trigger
+
+permissions:
+  contents: write # Allow the bot to commit and push
+
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Install Chrome (if not pre-installed)
+        run: |
+          if ! command -v google-chrome-stable &> /dev/null; then
+            wget -q https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+            sudo apt-get install -y ./google-chrome-stable_current_amd64.deb || true
+            rm google-chrome-stable_current_amd64.deb
+          fi
+          google-chrome-stable --version
+          echo "CHROME_PATH=$(which google-chrome-stable)" >> $GITHUB_ENV
+
+      - name: Install Xvfb
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y xvfb
+          Xvfb :99 -screen 0 1280x720x24 -ac -nolisten tcp &
+          sleep 2
+          echo "DISPLAY=:99" >> $GITHUB_ENV
+
+      - name: Run SC cache script
+        run: node scripts/cache-sc.mjs
+        env:
+          CHROME_PATH: ${{ env.CHROME_PATH }}
+          DISPLAY: ${{ env.DISPLAY }}
+
+      - name: Commit and push cache
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add cache/
+          if git diff --staged --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Update SC cache $(date -u +'%Y-%m-%d %H:%M') UTC"
+            git push
+          fi
+
+      - name: Upload logs on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sc-cache-logs
+          path: |
+            cache/
+            *.log
+          retention-days: 7

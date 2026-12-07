@@ -34,12 +34,14 @@ function log(...args) {
 }
 
 async function launchBrowser() {
-  log('Launching puppeteer-real-browser...')
+  log('Launching puppeteer-real-browser (headless=new mode)...')
+  // headless='new' uses Chrome's new headless mode — much less RAM than non-headless+Xvfb
+  // The turnstile:true auto-clicker should still work in new headless mode
   const result = await connect({
-    headless: false,
+    headless: 'new',
     turnstile: true,
     connectOption: { defaultViewport: null },
-    disableXvfb: false,
+    disableXvfb: true,  // no Xvfb needed in headless mode
     args: [
       '--no-sandbox',
       '--disable-dev-shm-usage',
@@ -71,7 +73,7 @@ async function launchBrowser() {
     page = null
     cfReady = false
   })
-  log('Browser launched.')
+  log('Browser launched (headless=new).')
 }
 
 async function solveCF() {

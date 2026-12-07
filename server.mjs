@@ -343,12 +343,20 @@ const server = http.createServer(async (req, res) => {
 
 async function start() {
   log('SC CF Browser Server starting on port', PORT)
-  await launchBrowser()
-  await solveCF()
+  // Start listening IMMEDIATELY so Render's health check passes
+  // Chrome + CF solve happen lazily on the first request
   server.listen(PORT, '0.0.0.0', () => {
     log(`Listening on http://0.0.0.0:${PORT}`)
+    log('Browser will be launched on first request (lazy init)')
+  })
+  // Launch browser in background (non-blocking) — if it fails, the server stays up
+  // and /health still responds. /api/sc/* endpoints will try to launch on demand.
+  launchBrowser().then(() => solveCF()).catch(e => {
+    log(`Background browser launch failed: ${e.message}`)
+    log('Server stays up — will retry on next request')
   })
   setInterval(async () => {
+    if (!cfReady) return
     log('Periodic CF refresh...')
     cfReady = false
     await solveCF().catch(() => {})
@@ -362,4 +370,12 @@ async function start() {
   }
 }
 
-start().catch(e => { console.error('Fatal:', e); process.exit(1) })
+// Global error handlers — never crash the process
+process.on('uncaughtException', (e) => {
+  console.error('[UNCAUGHT]', e.message)
+})
+process.on('unhandledRejection', (e) => {
+  console.error('[UNHANDLED]', e?.message || e)
+})
+
+start().catch(e => { console.error('Fatal:', e); /* don't exit — keep trying */ })

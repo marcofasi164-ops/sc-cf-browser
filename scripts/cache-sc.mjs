@@ -12,7 +12,7 @@ import { connect } from 'puppeteer-real-browser'
 import { writeFileSync, mkdirSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
 
-const SC_BASE = 'https://streaming-community.moi'
+const SC_BASE = 'https://streaming-community.ws'
 const CACHE_DIR = 'cache'
 const TITLES_DIR = join(CACHE_DIR, 'titles')
 const GENRES_DIR = join(CACHE_DIR, 'genres')

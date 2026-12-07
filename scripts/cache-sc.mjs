@@ -259,7 +259,7 @@ async function main() {
   const { all, byGenre } = await fetchAllTitles()
   log(`Total titles: ${all.length}`)
 
-  // Save home.json (mapped to SCTitle shape)
+  // Save home.json IMMEDIATELY (before fetching details)
   const homeMapped = all.map(mapItem)
   writeFileSync(join(CACHE_DIR, 'home.json'), JSON.stringify(homeMapped, null, 2))
   log(`Saved cache/home.json (${homeMapped.length} titles)`)
@@ -271,16 +271,24 @@ async function main() {
   }
   log(`Saved ${Object.keys(byGenre).length} genre files`)
 
-  // Fetch details for ALL titles
-  log(`Fetching details for ${all.length} titles...`)
+  // Fetch details for TOP 40 titles only (by rating, to keep runtime under 5 min)
+  // Full 210 titles would take ~17 min — too slow for a 30-min cron window.
+  // The rest fall back to FPT detail at runtime.
+  const sorted = [...all].sort((a, b) => {
+    const ra = parseFloat(a.rating) || 0
+    const rb = parseFloat(b.rating) || 0
+    return rb - ra
+  })
+  const topTitles = sorted.slice(0, 40)
+  log(`Fetching details for top ${topTitles.length} titles (by rating)...`)
   let count = 0
-  for (const t of all) {
+  for (const t of topTitles) {
     try {
       const detail = await fetchTitleDetail(t.id, t.slug)
       if (detail) {
         writeFileSync(join(TITLES_DIR, `${t.id}.json`), JSON.stringify(detail, null, 2))
         count++
-        if (count % 20 === 0) log(`  ${count}/${all.length} details fetched`)
+        if (count % 10 === 0) log(`  ${count}/${topTitles.length} details fetched`)
       }
     } catch (e) {
       log(`Title ${t.id} err: ${e.message}`)

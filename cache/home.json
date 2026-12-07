@@ -2658,6 +2658,22 @@
     ]
   },
   {
+    "id": 45731,
+    "slug": "cooked",
+    "name": "Cooked",
+    "type": "tv",
+    "score": "7.3",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/qvldYM2RUEvK3w2M0YXlrJWblkf.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/qvldYM2RUEvK3w2M0YXlrJWblkf.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2016",
+    "imdbId": "tt5347906",
+    "genres": [
+      "Documentario"
+    ]
+  },
+  {
     "id": 45720,
     "slug": "the-jigsaw-puzzle-murder",
     "name": "The Jigsaw Puzzle Murder",
@@ -3129,22 +3145,6 @@
     "plot": "Beth Holloway, la madre di Natalee, racconta la storia completa e definitiva del caso che l'ha tormentata negli ultimi 20 anni, dal giorno della scomparsa di Natalee alla drammatica confessione di due",
     "year": "2026",
     "imdbId": "tt43681696",
-    "genres": [
-      "Documentario"
-    ]
-  },
-  {
-    "id": 45458,
-    "slug": "lepopea-dei-barolo-boys",
-    "name": "L'epopea dei Barolo Boys",
-    "type": "movie",
-    "score": "6.5",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/sfh1HLKOfKshBqsaDjNqy9VV0AQ.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/sfh1HLKOfKshBqsaDjNqy9VV0AQ.jpg",
-    "seasonsCount": 0,
-    "plot": "",
-    "year": "2014",
-    "imdbId": "tt3792124",
     "genres": [
       "Documentario"
     ]
@@ -4195,6 +4195,23 @@
     ]
   },
   {
+    "id": 45730,
+    "slug": "klara-e-il-sole",
+    "name": "Klara e il sole",
+    "type": "movie",
+    "score": "6.2",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/wKvIoVVipRHsN47QwfHxjmM2Jns.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/wKvIoVVipRHsN47QwfHxjmM2Jns.jpg",
+    "seasonsCount": 0,
+    "plot": "La storia di Klara, un'Amica Artificiale il cui unico desiderio è trovare la casa perfetta. Quando Klara incontra Josie, le due scoprono fin da subito una forte affinità e, sebbene la ragazza viva un ",
+    "year": "2026",
+    "imdbId": "tt14371256",
+    "genres": [
+      "Fantascienza",
+      "Drammatico"
+    ]
+  },
+  {
     "id": 45723,
     "slug": "timestalker",
     "name": "Timestalker",
@@ -4717,26 +4734,6 @@
       "Fantasy",
       "Azione",
       "Avventura"
-    ]
-  },
-  {
-    "id": 44648,
-    "slug": "la-donna-bionica",
-    "name": "La donna bionica",
-    "type": "tv",
-    "score": "6.7",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/eZwwgRVkoO6RHtK53ytsFDRuakU.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/eZwwgRVkoO6RHtK53ytsFDRuakU.jpg",
-    "seasonsCount": 0,
-    "plot": "Dopo l'incidente con il paracadute, il colonnello Steve Austin, chiede ad Oscar di fare tutto il possibile per salvarle la vita, dopo l'intervento Jaime decide di mettere al servizio dell'OSI, ufficio",
-    "year": "1976",
-    "imdbId": "tt0073965",
-    "genres": [
-      "Fantascienza",
-      "Fantasy",
-      "Azione",
-      "Avventura",
-      "Drammatico"
     ]
   },
   {

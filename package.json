@@ -1,0 +1,17 @@
+{
+  "name": "sc-cf-browser",
+  "version": "1.0.0",
+  "description": "CF bypass proxy for streaming-community.moi using puppeteer-real-browser",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "puppeteer-real-browser": "^1.4.4",
+    "chrome-launcher": "1.2.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

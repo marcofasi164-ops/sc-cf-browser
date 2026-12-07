@@ -74,6 +74,8 @@ async function solveCF() {
 }
 
 async function fetchViaSC(url) {
+  // Log current page URL for debugging
+  const currentUrl = page.url()
   const result = await page.evaluate(async (u) => {
     try {
       const r = await fetch(u, { headers: { Accept: 'application/json' } })
@@ -83,6 +85,8 @@ async function fetchViaSC(url) {
       return { status: 0, body: e.message }
     }
   }, url)
+  // Debug log
+  log(`  fetch ${url.slice(-60)} → status=${result.status} bodyLen=${result.body.length} (page: ${currentUrl.slice(0, 50)})`)
   if (result.status === 403) {
     log('Got 403, re-solving CF...')
     await solveCF()

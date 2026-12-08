@@ -2,16 +2,22 @@
   "id": 45632,
   "slug": "dragon-ball-super-beerus",
   "name": "Dragon Ball Super: Beerus",
-  "plot": "",
-  "type": "movie",
+  "plot": "Dopo la sconfitta di Majin Buu, la Terra vive un periodo di pace. Ma nell'Universo 7 si risveglia Beerus, il temibile Dio della Distruzione, incuriosito da una profezia che parla di un guerriero Saiyan capace di tenergli testa. Seguendo queste voci, Beerus arriva sulla Terra e incontra Goku e i suoi compagni. Quello che inizia come una semplice sfida si trasforma presto in una minaccia reale: se nessuno riuscirà a soddisfare Beerus, il pianeta verrà distrutto. Per salvare la Terra, Goku e Vegeta dovranno superare i propri limiti e affrontare un potere mai visto prima, dando inizio a una nuova era di battaglie divine.",
+  "type": "tv",
   "status": "",
-  "score": "",
-  "releaseDate": "",
+  "score": "8.8",
+  "releaseDate": "2026",
   "runtime": "",
   "posterUrl": "",
   "coverUrl": "",
-  "genres": [],
+  "genres": [
+    "Animazione",
+    "Azione",
+    "Avventura",
+    "Fantascienza",
+    "Fantasy"
+  ],
   "episodes": [],
   "seasonsCount": 0,
-  "imdbId": ""
+  "imdbId": "tt39395275"
 }

@@ -1,17 +1,21 @@
 {
   "id": 45692,
   "slug": "100-days-of-deception",
-  "name": "streaming-community.ws | 525: SSL handshake failed",
-  "plot": "",
-  "type": "movie",
+  "name": "100 Days of Deception",
+  "plot": "Cercando la libertà, la migliore borseggiatrice di Gyeongseong si infiltra nel governo coloniale giapponese per rubare segreti... ma si innamora del figlio del suo obiettivo.",
+  "type": "tv",
   "status": "",
-  "score": "",
-  "releaseDate": "",
+  "score": "8.7",
+  "releaseDate": "2026",
   "runtime": "",
   "posterUrl": "",
   "coverUrl": "",
-  "genres": [],
+  "genres": [
+    "Azione",
+    "Avventura",
+    "Drammatico"
+  ],
   "episodes": [],
   "seasonsCount": 0,
-  "imdbId": ""
+  "imdbId": "tt39201866"
 }

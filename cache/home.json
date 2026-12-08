@@ -1625,6 +1625,23 @@
     ]
   },
   {
+    "id": 45733,
+    "slug": "il-capo-perfetto",
+    "name": "Il capo perfetto",
+    "type": "tv",
+    "score": "5.9",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/81f5FIjw3pPHKwzdWyPQKElpPHb.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/81f5FIjw3pPHKwzdWyPQKElpPHb.jpg",
+    "seasonsCount": 0,
+    "plot": "Giulio Zagni è «il capo perfetto», il sovrano indiscusso e amato della sua fabbrica di volanti e della sua famiglia. Amici, parenti e dipendenti possono andare fuori strada, perché lui è sempre lì per",
+    "year": "2026",
+    "imdbId": "tt38811120",
+    "genres": [
+      "Commedia",
+      "Drammatico"
+    ]
+  },
+  {
     "id": 45729,
     "slug": "the-12-dates-of-christmas",
     "name": "The 12 Dates of Christmas",
@@ -2113,25 +2130,6 @@
     "imdbId": "tt34724686",
     "genres": [
       "Commedia"
-    ]
-  },
-  {
-    "id": 45539,
-    "slug": "my-weird-school",
-    "name": "My Weird School",
-    "type": "movie",
-    "score": "5.4",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/y0rRAxg4WBC91IKRAaGckQysrG0.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/y0rRAxg4WBC91IKRAaGckQysrG0.jpg",
-    "seasonsCount": 0,
-    "plot": "",
-    "year": "2025",
-    "imdbId": "tt34254116",
-    "genres": [
-      "Commedia",
-      "Famiglia",
-      "Tv Show",
-      "Fantascienza"
     ]
   },
   {

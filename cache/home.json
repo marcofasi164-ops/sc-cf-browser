@@ -2658,6 +2658,22 @@
     ]
   },
   {
+    "id": 45732,
+    "slug": "the-baddest-speechwriter-of-all-storia-dellavvocato-di-martin-luther-king",
+    "name": "The Baddest Speechwriter of All: storia dell'avvocato di Martin Luther King",
+    "type": "movie",
+    "score": "0.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/4rkG2U0OOauyiYLYsBdfuikLlWY.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/4rkG2U0OOauyiYLYsBdfuikLlWY.jpg",
+    "seasonsCount": 0,
+    "plot": "Clarence B. Jones, avvocato e scrittore dei discorsi di Martin Luther King Jr., racconta i sacrifici dell'attivismo e le sorprendenti verità del fare la storia.",
+    "year": "2026",
+    "imdbId": "tt39196105",
+    "genres": [
+      "Documentario"
+    ]
+  },
+  {
     "id": 45731,
     "slug": "cooked",
     "name": "Cooked",
@@ -3129,22 +3145,6 @@
     "plot": "Esplora attraverso un ritratto a più livelli della frontiera americana, dai veri pionieri alle forze dell'ordine e alle battaglie per la terra e la libertà.",
     "year": "2025",
     "imdbId": "tt27052640",
-    "genres": [
-      "Documentario"
-    ]
-  },
-  {
-    "id": 45473,
-    "slug": "taken-il-caso-natalee-holloway",
-    "name": "Taken: il caso Natalee Holloway",
-    "type": "tv",
-    "score": "6.5",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/rKyjcuSbsDDDcIisa6cx5k5yQNa.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/rKyjcuSbsDDDcIisa6cx5k5yQNa.jpg",
-    "seasonsCount": 0,
-    "plot": "Beth Holloway, la madre di Natalee, racconta la storia completa e definitiva del caso che l'ha tormentata negli ultimi 20 anni, dal giorno della scomparsa di Natalee alla drammatica confessione di due",
-    "year": "2026",
-    "imdbId": "tt43681696",
     "genres": [
       "Documentario"
     ]
@@ -3657,6 +3657,541 @@
       "Drammatico",
       "Romantico",
       "Thriller"
+    ]
+  },
+  {
+    "id": 45727,
+    "slug": "soy-luna-ritorno-sulla-pista",
+    "name": "Soy Luna: Ritorno sulla pista",
+    "type": "tv",
+    "score": "7.4",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/bxVoTkGOLPYqjA4sAcxPMgspDSz.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/bxVoTkGOLPYqjA4sAcxPMgspDSz.jpg",
+    "seasonsCount": 0,
+    "plot": "Luna torna a pattinare dopo un incidente. In questo seguito vediamo l’eroina tornare al Jam & Roller, dove il suo ritorno si scontra con nuovi ostacoli. Le sue vecchie passioni e un avversario misteri",
+    "year": "2026",
+    "imdbId": "tt41515375",
+    "genres": [
+      "Famiglia",
+      "Commedia",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45704,
+    "slug": "paul-un-pinguino-da-salvare",
+    "name": "Paul - Un Pinguino Da Salvare",
+    "type": "movie",
+    "score": "5.5",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/m9wmyNhdDK4jSsJfZknR5RWjZJU.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/m9wmyNhdDK4jSsJfZknR5RWjZJU.jpg",
+    "seasonsCount": 0,
+    "plot": "Quattro sorelle caotiche devono salvare un pinguino danzante dai maghi malvagi che vogliono usarlo per il loro spettacolo di ritorno a Las Vegas.",
+    "year": "2024",
+    "imdbId": "tt6647982",
+    "genres": [
+      "Famiglia"
+    ]
+  },
+  {
+    "id": 45617,
+    "slug": "flavia-de-luce-una-piccola-sherlock-holmes",
+    "name": "Flavia de Luce - Una piccola Sherlock Holmes",
+    "type": "movie",
+    "score": "6.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/xwm7TGTmQcM2PkVvMxTjpYYk600.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/xwm7TGTmQcM2PkVvMxTjpYYk600.jpg",
+    "seasonsCount": 0,
+    "plot": "Le avventure di Flavia de Luce, una ragazzina di undici anni che è al tempo stesso un’investigatrice dilettante e un’esperta di veleni. Quando scopre un cadavere nell’antica e fatiscente dimora di fam",
+    "year": "2026",
+    "imdbId": "tt11662534",
+    "genres": [
+      "Famiglia",
+      "Avventura",
+      "Mistero",
+      "Commedia"
+    ]
+  },
+  {
+    "id": 45608,
+    "slug": "un-piccolo-indiano",
+    "name": "Un piccolo indiano",
+    "type": "movie",
+    "score": "6.1",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/fPwJ82UoWF1NvC3prhlQ3WMNhKN.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/fPwJ82UoWF1NvC3prhlQ3WMNhKN.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "1973",
+    "imdbId": "tt0070481",
+    "genres": [
+      "Famiglia",
+      "Commedia",
+      "Western"
+    ]
+  },
+  {
+    "id": 45585,
+    "slug": "amy",
+    "name": "Amy",
+    "type": "movie",
+    "score": "6.4",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/5trg8FZd1Jd9gAPHeN2KVB9Y3S2.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/5trg8FZd1Jd9gAPHeN2KVB9Y3S2.jpg",
+    "seasonsCount": 0,
+    "plot": "Boston, primi anni del Novecento. Protagonista della storia è Amy Medford, una donna che decide di abbandonare la sua agiata vita accanto al ricco marito Elliot e di trasferirsi in una zona rurale sui",
+    "year": "1981",
+    "imdbId": "tt0082017",
+    "genres": [
+      "Famiglia",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45522,
+    "slug": "la-leggenda-di-lobo",
+    "name": "La leggenda di Lobo",
+    "type": "movie",
+    "score": "6.6",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/o6z7YSajHxNBWuJaAAn9hplXWcV.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/o6z7YSajHxNBWuJaAAn9hplXWcV.jpg",
+    "seasonsCount": 0,
+    "plot": "Un cucciolo di lupo sfugge a un massacro di cacciatori, cresce e diventa tanto furbo e coraggioso da essere ricercato da tutti gli uomini della zona. Salva la sua compagna prigioniera e torna alla vit",
+    "year": "1962",
+    "imdbId": "tt0056173",
+    "genres": [
+      "Famiglia",
+      "Avventura"
+    ]
+  },
+  {
+    "id": 45466,
+    "slug": "un-cucciolo-per-natale",
+    "name": "Un cucciolo per Natale",
+    "type": "movie",
+    "score": "6.4",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg",
+    "seasonsCount": 0,
+    "plot": "L'autore bestseller di \"Dalla parte di Bailey\" presenta la storia di una famiglia in crisi, in cui una ragazza adolescente e il nonno con il suo fedele bassotto cercano di tenere tutti uniti a Natale.",
+    "year": "2026",
+    "imdbId": "tt38515310",
+    "genres": [
+      "Famiglia",
+      "Commedia",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45124,
+    "slug": "thomas-friends-dinos-and-discoveries",
+    "name": "Thomas & Friends: Dinos and Discoveries",
+    "type": "movie",
+    "score": "6.9",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/jzNognFhq5bE4N8p5AFVVucuq3U.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/jzNognFhq5bE4N8p5AFVVucuq3U.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2015",
+    "imdbId": "tt3835902",
+    "genres": [
+      "Famiglia",
+      "Animazione"
+    ]
+  },
+  {
+    "id": 45034,
+    "slug": "il-favoloso-viaggio-di-tommy",
+    "name": "Il favoloso viaggio di Tommy",
+    "type": "movie",
+    "score": "5.5",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/549lwJutVjIrshU9lH6KQj3nzWD.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/549lwJutVjIrshU9lH6KQj3nzWD.jpg",
+    "seasonsCount": 0,
+    "plot": "Benvenuti nel mondo dei francobolli con Tommy Tricker e i suoi amici, che impareranno la magia di viaggiare nel tempo e nello spazio al solo costo del francobollo. Ma, naturalmente, niente è così faci",
+    "year": "1994",
+    "imdbId": "tt0110976",
+    "genres": [
+      "Famiglia",
+      "Avventura"
+    ]
+  },
+  {
+    "id": 44899,
+    "slug": "tommy-tricker-viaggiatori-nel-francobollo",
+    "name": "Tommy Tricker - Viaggiatori nel francobollo",
+    "type": "movie",
+    "score": "6.7",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/3lmyqrYZrSG78RgtMDNm72AtnvQ.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/3lmyqrYZrSG78RgtMDNm72AtnvQ.jpg",
+    "seasonsCount": 0,
+    "plot": "Raggirato da Tommy, Ralph cede un prezioso francobollo della collezione di papà. Con la sorella Nancy tenta di recuperarlo, scopre una collezione di valori postali che vale un tesoro e rimpicciolisce ",
+    "year": "1988",
+    "imdbId": "tt0096282",
+    "genres": [
+      "Famiglia",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": 44855,
+    "slug": "mucha-lucha",
+    "name": "Mucha Lucha",
+    "type": "tv",
+    "score": "5.8",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/w12B6di7moo2otX4X4y3y3gKagz.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/w12B6di7moo2otX4X4y3y3gKagz.jpg",
+    "seasonsCount": 0,
+    "plot": "Mucha Lucha è un cartone animato che tratta di wrestling messicano, la Lucha libre. Protagonisti sono tre studenti: Rikochet, Buena Girl e la Pulce. Il primo è un ragazzo patriottico, buono, ma irresp",
+    "year": "2002",
+    "imdbId": "tt0353115",
+    "genres": [
+      "Famiglia",
+      "Commedia",
+      "Animazione"
+    ]
+  },
+  {
+    "id": 44795,
+    "slug": "andre-un-amico-con-le-pinne",
+    "name": "Andre - Un amico con le pinne",
+    "type": "movie",
+    "score": "5.8",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/nzwp9A5ctvxVNBVopomw3E7c24f.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/nzwp9A5ctvxVNBVopomw3E7c24f.jpg",
+    "seasonsCount": 0,
+    "plot": "La famiglia Whitney adotta un cucciolo di foca rimasto orfano, il quale, dopo lo svezzamento, darà molti problemi alla sua famiglia adottiva; la situazione avrà ampio risalto nei media, i quali porter",
+    "year": "1994",
+    "imdbId": "tt0109120",
+    "genres": [
+      "Famiglia",
+      "Avventura",
+      "Commedia"
+    ]
+  },
+  {
+    "id": 44767,
+    "slug": "charlie-e-langelo",
+    "name": "Charlie e l'angelo",
+    "type": "movie",
+    "score": "6.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/lrRCt8z8RhnNcHDiPaTMwOJk61h.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/lrRCt8z8RhnNcHDiPaTMwOJk61h.jpg",
+    "seasonsCount": 0,
+    "plot": "Charley è un uomo di famiglia maniaco del lavoro che scopre da un angelo che il suo \"numero è aumentato\" e morirà presto, quindi cerca di cambiare i suoi modi e di essere un marito e un padre migliore",
+    "year": "1973",
+    "imdbId": "tt0069866",
+    "genres": [
+      "Famiglia",
+      "Fantasy",
+      "Commedia"
+    ]
+  },
+  {
+    "id": 44749,
+    "slug": "thundercats-roar",
+    "name": "ThunderCats Roar",
+    "type": "tv",
+    "score": "2.2",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/tVylT3VPoQdwce1NQChuyvKFtDz.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/tVylT3VPoQdwce1NQChuyvKFtDz.jpg",
+    "seasonsCount": 0,
+    "plot": "La serie ruota attorno alle vicende di Lion-O e a tutte le due disavventure nel cercare di sconfiggere il perfido e malvagio Mumm-Ra.",
+    "year": "2020",
+    "imdbId": "tt8435344",
+    "genres": [
+      "Famiglia",
+      "Animazione",
+      "Commedia",
+      "Azione",
+      "Avventura"
+    ]
+  },
+  {
+    "id": 44747,
+    "slug": "lego-masters",
+    "name": "LEGO Masters",
+    "type": "tv",
+    "score": "6.3",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/yOXuSIcboLvDWGjfFmr9vTDZaTH.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/yOXuSIcboLvDWGjfFmr9vTDZaTH.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2017",
+    "imdbId": "tt7332868",
+    "genres": [
+      "Reality",
+      "Famiglia"
+    ]
+  },
+  {
+    "id": 44730,
+    "slug": "zig-sharko",
+    "name": "Zig & Sharko",
+    "type": "tv",
+    "score": "6.7",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/cdnKMeCCji3nA5HPt2qboIFPzOc.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/cdnKMeCCji3nA5HPt2qboIFPzOc.jpg",
+    "seasonsCount": 0,
+    "plot": "La serie narra dei tentativi della buffa iena Zig, aiutata dal paguro Bernie, di mangiarsi la sirena Marina, che tuttavia è sempre protetta dallo squalo Sharko.",
+    "year": "2010",
+    "imdbId": "tt2046005",
+    "genres": [
+      "Famiglia",
+      "Commedia",
+      "Animazione"
+    ]
+  },
+  {
+    "id": 44680,
+    "slug": "jayce-il-cavaliere-dello-spazio",
+    "name": "Jayce il cavaliere dello spazio",
+    "type": "tv",
+    "score": "7.2",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/2cWiAykgUuINyRcPwEgUMmJbDhN.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/2cWiAykgUuINyRcPwEgUMmJbDhN.jpg",
+    "seasonsCount": 0,
+    "plot": "Audric è un botanico e biotecnologo che ha creato a scopo benefico in una delle sue serre un vegetale in grado di sopravvivere in ogni luogo. Purtroppo qualcosa va storto e una delle piante si trasfor",
+    "year": "1985",
+    "imdbId": "tt0217941",
+    "genres": [
+      "Famiglia",
+      "Animazione",
+      "Fantascienza",
+      "Fantasy",
+      "Azione",
+      "Avventura"
+    ]
+  },
+  {
+    "id": 44676,
+    "slug": "le-nuove-avventure-di-winnie-the-pooh",
+    "name": "Le nuove avventure di Winnie the Pooh",
+    "type": "tv",
+    "score": "7.6",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/b9f5EUEOIyV50M46mgFeJ3P5t2K.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/b9f5EUEOIyV50M46mgFeJ3P5t2K.jpg",
+    "seasonsCount": 0,
+    "plot": "Serie televisiva che vede protagonisti tutti gli abitanti del Bosco dei 100 Acri. Winnie the Pooh, assieme al suo inseparabile amico Christopher Robin, porteranno ai più piccoli avventure e situazioni",
+    "year": "1988",
+    "imdbId": "tt0165052",
+    "genres": [
+      "Famiglia",
+      "Animazione",
+      "Commedia"
+    ]
+  },
+  {
+    "id": 44671,
+    "slug": "ulysse-31",
+    "name": "Ulysse 31",
+    "type": "tv",
+    "score": "8.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/fJLwSnPxQWDj6BFopbAg2qTMQPr.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/fJLwSnPxQWDj6BFopbAg2qTMQPr.jpg",
+    "seasonsCount": 0,
+    "plot": "Alla fine del suo compito sul pianeta Troia, Ulisse decide di rientrare sul pianeta Terra, ma durante il viaggio di ritorno la sua astronave viene attaccata dal robot Polifemo. Per salvare l'astronave",
+    "year": "1981",
+    "imdbId": "tt0131190",
+    "genres": [
+      "Famiglia",
+      "Animazione",
+      "Fantascienza",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": 44668,
+    "slug": "wacky-races-le-corse-pazze",
+    "name": "Wacky Races - Le corse pazze",
+    "type": "tv",
+    "score": "7.5",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/yHeolC3qvELoeq8poh7BsMpBKd9.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/yHeolC3qvELoeq8poh7BsMpBKd9.jpg",
+    "seasonsCount": 0,
+    "plot": "Un gruppo di coloriti personaggi, ciascuno con una propria particolare autovettura, partecipa a una gara automobilistica a tappe itinerante per gli Stati Uniti d'America. Fra questi il cattivo Dick Da",
+    "year": "1968",
+    "imdbId": "tt0122365",
+    "genres": [
+      "Famiglia",
+      "Animazione",
+      "Commedia"
+    ]
+  },
+  {
+    "id": 44666,
+    "slug": "una-famiglia-del-terzo-tipo",
+    "name": "Una famiglia del terzo tipo",
+    "type": "tv",
+    "score": "7.8",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/sUB4lZghNnwQywKqgjIfJsyBqI2.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/sUB4lZghNnwQywKqgjIfJsyBqI2.jpg",
+    "seasonsCount": 0,
+    "plot": "La serie racconta le avventure della famiglia Solomon, ovvero dell'equipaggio di esploratori extraterrestri che ha preso le sembianze dei componenti di una \"famiglia media\" americana allo scopo di stu",
+    "year": "1996",
+    "imdbId": "tt0115082",
+    "genres": [
+      "Famiglia",
+      "Fantascienza",
+      "Fantasy",
+      "Commedia",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 44660,
+    "slug": "tazmania",
+    "name": "Tazmania",
+    "type": "tv",
+    "score": "6.7",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/ozqJKBZq3k7BjyAwv2A7V1Zv6Ba.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/ozqJKBZq3k7BjyAwv2A7V1Zv6Ba.jpg",
+    "seasonsCount": 0,
+    "plot": "Senza dubbio il teenager più selvaggio a sud dell'equatore, Taz vive per divertirsi, ha un insaziabile appetito (mangia tutto quello che vede) e lavora come fattorino al bizzarro Hotel Tanzmania...",
+    "year": "1991",
+    "imdbId": "tt0103562",
+    "genres": [
+      "Famiglia",
+      "Animazione",
+      "Commedia"
+    ]
+  },
+  {
+    "id": 44655,
+    "slug": "ewoks",
+    "name": "Ewoks",
+    "type": "tv",
+    "score": "5.9",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/gu7FdhTki8lBiGceQlsL7H6o3ky.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/gu7FdhTki8lBiGceQlsL7H6o3ky.jpg",
+    "seasonsCount": 0,
+    "plot": "C'è una grave siccità su Endor, la malvagia strega Morag cattura e maledice Izrina, regina dei Wisties. Ora, quando Izrina e gli altri Wisties volano, qualsiasi cosa tocchino si incendia - anche i sac",
+    "year": "1985",
+    "imdbId": "tt0088515",
+    "genres": [
+      "Famiglia",
+      "Animazione",
+      "Fantascienza",
+      "Fantasy",
+      "Azione",
+      "Avventura"
+    ]
+  },
+  {
+    "id": 44573,
+    "slug": "danny-go",
+    "name": "Danny Go!",
+    "type": "tv",
+    "score": "8.2",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/fB0oxr8ewSr7Cb37sRZ3LHCg970.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/fB0oxr8ewSr7Cb37sRZ3LHCg970.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2019",
+    "imdbId": "tt13158394",
+    "genres": [
+      "Famiglia"
+    ]
+  },
+  {
+    "id": 44559,
+    "slug": "space-camp-gravita-zero",
+    "name": "Space Camp - Gravità zero",
+    "type": "movie",
+    "score": "5.8",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/h4VyCKigzsvalsQV4FOJ247nGeY.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/h4VyCKigzsvalsQV4FOJ247nGeY.jpg",
+    "seasonsCount": 0,
+    "plot": "Quattro diciottenni - due ragazzi e due ragazze - partecipano ad una sessione di studi promossa dalla NASA per conoscere le fasi di addestramento degli astronauti e della preparazione al volo nello sp",
+    "year": "1986",
+    "imdbId": "tt0091993",
+    "genres": [
+      "Famiglia",
+      "Avventura",
+      "Fantascienza"
+    ]
+  },
+  {
+    "id": 44201,
+    "slug": "r-l-stine-i-racconti-del-brivido-un-demone-in-corpo",
+    "name": "R. L. Stine - I racconti del brivido - Un demone in corpo",
+    "type": "movie",
+    "score": "4.7",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/7kxj37nvfrwEEwvjBZlo0oM16Z8.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/7kxj37nvfrwEEwvjBZlo0oM16Z8.jpg",
+    "seasonsCount": 0,
+    "plot": "Max non ha occhi che per Cammy, la ragazza dai capelli rossi più popolare della scuola. Quando riesce finalmente a ottenere un appuntamento con lei per il giorno di Halloween, il fantasma Phears scate",
+    "year": "2014",
+    "imdbId": "tt3138192",
+    "genres": [
+      "Famiglia",
+      "Fantasy",
+      "Horror"
+    ]
+  },
+  {
+    "id": 44189,
+    "slug": "lanfora-di-clio",
+    "name": "L'anfora di Clio",
+    "type": "movie",
+    "score": "0.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/yLNx89F9SXc6Wl5gsrqBzq642lE.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/yLNx89F9SXc6Wl5gsrqBzq642lE.jpg",
+    "seasonsCount": 0,
+    "plot": "Nel magico tempio di Elicona, la musa della Commedia Thalia si ritrova da sola a gestire tutte le incombenze delle sue sorelle muse dell'arte. Un giorno un corriere di AmaZeus, l'agenzia di consegne d",
+    "year": "2020",
+    "imdbId": "",
+    "genres": [
+      "Famiglia"
+    ]
+  },
+  {
+    "id": 44156,
+    "slug": "far-til-fire-og-ulveungerne",
+    "name": "Far til fire og ulveungerne",
+    "type": "movie",
+    "score": "5.8",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/6SgQ0SapDHGD4ZcUJl2i2ZIsuNv.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/6SgQ0SapDHGD4ZcUJl2i2ZIsuNv.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "1958",
+    "imdbId": "tt0051603",
+    "genres": [
+      "Famiglia"
+    ]
+  },
+  {
+    "id": 43894,
+    "slug": "al-lavoro-con-blippi",
+    "name": "Al lavoro con Blippi!",
+    "type": "tv",
+    "score": "5.4",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/lUWLMuSRkzTs71N1OWrvdlps0U5.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/lUWLMuSRkzTs71N1OWrvdlps0U5.jpg",
+    "seasonsCount": 0,
+    "plot": "Blippi e Meekah hanno una missione: imparare a conoscere ogni tipo di lavoro. Dal guidare un monster truck al preparare pizze, non c'è lavoro troppo grande o troppo piccolo.",
+    "year": "2025",
+    "imdbId": "tt33522709",
+    "genres": [
+      "Famiglia"
+    ]
+  },
+  {
+    "id": 43890,
+    "slug": "wolfboy-e-la-fabbrica-del-tutto",
+    "name": "Wolfboy e la Fabbrica del Tutto",
+    "type": "tv",
+    "score": "7.6",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/4jALkDRu045JOzH7wFYdeFJe03s.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/4jALkDRu045JOzH7wFYdeFJe03s.jpg",
+    "seasonsCount": 0,
+    "plot": "Nel magico regno della Fabbrica del Tutto, William Wolfe è Wolfboy. Con i suoi nuovi amici spiritelli, un bambino fuori dall’ordinario impara che una fervida immaginazione e una creatività senza limit",
+    "year": "2021",
+    "imdbId": "tt15389676",
+    "genres": [
+      "Famiglia",
+      "Animazione"
     ]
   },
   {

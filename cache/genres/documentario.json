@@ -1,5 +1,21 @@
 [
   {
+    "id": 45732,
+    "slug": "the-baddest-speechwriter-of-all-storia-dellavvocato-di-martin-luther-king",
+    "name": "The Baddest Speechwriter of All: storia dell'avvocato di Martin Luther King",
+    "type": "movie",
+    "score": "0.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/4rkG2U0OOauyiYLYsBdfuikLlWY.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/4rkG2U0OOauyiYLYsBdfuikLlWY.jpg",
+    "seasonsCount": 0,
+    "plot": "Clarence B. Jones, avvocato e scrittore dei discorsi di Martin Luther King Jr., racconta i sacrifici dell'attivismo e le sorprendenti verità del fare la storia.",
+    "year": "2026",
+    "imdbId": "tt39196105",
+    "genres": [
+      "Documentario"
+    ]
+  },
+  {
     "id": 45731,
     "slug": "cooked",
     "name": "Cooked",
@@ -471,22 +487,6 @@
     "plot": "Esplora attraverso un ritratto a più livelli della frontiera americana, dai veri pionieri alle forze dell'ordine e alle battaglie per la terra e la libertà.",
     "year": "2025",
     "imdbId": "tt27052640",
-    "genres": [
-      "Documentario"
-    ]
-  },
-  {
-    "id": 45473,
-    "slug": "taken-il-caso-natalee-holloway",
-    "name": "Taken: il caso Natalee Holloway",
-    "type": "tv",
-    "score": "6.5",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/rKyjcuSbsDDDcIisa6cx5k5yQNa.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/rKyjcuSbsDDDcIisa6cx5k5yQNa.jpg",
-    "seasonsCount": 0,
-    "plot": "Beth Holloway, la madre di Natalee, racconta la storia completa e definitiva del caso che l'ha tormentata negli ultimi 20 anni, dal giorno della scomparsa di Natalee alla drammatica confessione di due",
-    "year": "2026",
-    "imdbId": "tt43681696",
     "genres": [
       "Documentario"
     ]

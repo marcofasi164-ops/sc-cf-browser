@@ -1,5 +1,23 @@
 [
   {
+    "id": 45735,
+    "slug": "american-sweatshop",
+    "name": "American Sweatshop",
+    "type": "movie",
+    "score": "5.5",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/38OuhBN7yga2nJSP16VPSOJ2Mwz.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/38OuhBN7yga2nJSP16VPSOJ2Mwz.jpg",
+    "seasonsCount": 0,
+    "plot": "Daisy Moriarty cerca di tenere insieme la sua vita caotica mentre lavora nel lato oscuro di internet. Insieme a un team eccentrico, analizza contenuti segnalati. Ma un video sconvolgente la trascina f",
+    "year": "2025",
+    "imdbId": "tt32387554",
+    "genres": [
+      "Thriller",
+      "Mistero",
+      "Drammatico"
+    ]
+  },
+  {
     "id": 45724,
     "slug": "il-commissario-le-guen-e-il-caso-gassot",
     "name": "Il commissario Le Guen e il caso Gassot",
@@ -498,25 +516,6 @@
     "imdbId": "tt25188294",
     "genres": [
       "Thriller"
-    ]
-  },
-  {
-    "id": 44937,
-    "slug": "a-a-a-massaggiatrice-bella-presenza-offresi",
-    "name": "A.A.A. Massaggiatrice bella presenza offresi...",
-    "type": "movie",
-    "score": "5.2",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/uFMjWm7YN9DLaSlaT2yYontUju6.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/uFMjWm7YN9DLaSlaT2yYontUju6.jpg",
-    "seasonsCount": 0,
-    "plot": "La giovane Cristina abbandona i genitori lamentando una sempre più forte necessità di libertà e manifestando la volontà di rendersi indipendente economicamente. Il padre risente molto dell'allontaname",
-    "year": "1972",
-    "imdbId": "tt0068162",
-    "genres": [
-      "Thriller",
-      "Crime",
-      "Mistero",
-      "Horror"
     ]
   }
 ]

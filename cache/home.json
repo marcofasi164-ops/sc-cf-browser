@@ -1625,6 +1625,23 @@
     ]
   },
   {
+    "id": 45743,
+    "slug": "non-ce-bisogno-di-presentazioni-con-david-letterman",
+    "name": "Non c'è bisogno di presentazioni - Con David Letterman",
+    "type": "tv",
+    "score": "7.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/5dObN91CjQPUhgQoEMbpmLTtxc8.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/5dObN91CjQPUhgQoEMbpmLTtxc8.jpg",
+    "seasonsCount": 0,
+    "plot": "In questo talk show il mitico David Letterman ospita personalità di livello mondiale per interviste approfondite e gite all'insegna della curiosità.",
+    "year": "2018",
+    "imdbId": "tt7829834",
+    "genres": [
+      "Talk Show",
+      "Commedia"
+    ]
+  },
+  {
     "id": 45736,
     "slug": "the-invite-il-piacere-e-tutto-nostro",
     "name": "The Invite - Il piacere è tutto nostro",
@@ -2115,23 +2132,6 @@
       "Commedia",
       "Azione",
       "Avventura"
-    ]
-  },
-  {
-    "id": 45549,
-    "slug": "would-you-marry-me",
-    "name": "Would You Marry Me?",
-    "type": "tv",
-    "score": "7.3",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/7qCxPXnoAIBPcDOnN6zXmubp3s9.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/7qCxPXnoAIBPcDOnN6zXmubp3s9.jpg",
-    "seasonsCount": 0,
-    "plot": "Poco prima delle nozze, Meri scopre che il fidanzato la tradisce. Come se non bastasse, viene truffata e perde la casa, ma la fortuna le sorride: vince una residenza di lusso da 5 miliardi di won, la ",
-    "year": "2025",
-    "imdbId": "tt38220632",
-    "genres": [
-      "Commedia",
-      "Drammatico"
     ]
   },
   {

@@ -1,5 +1,57 @@
 [
   {
+    "id": 45742,
+    "slug": "permafrost",
+    "name": "Permafrost",
+    "type": "movie",
+    "score": "0.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/3H3s1dA2jfY7SBM3YFPcaAdfk68.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/3H3s1dA2jfY7SBM3YFPcaAdfk68.jpg",
+    "seasonsCount": 0,
+    "plot": "Un virus letale finisce nelle mani sbagliate e due poliziotti molto diversi tra loro devono unire le forze per sventare un attentato durante la cerimonia dei Nobel a Stoccolma.",
+    "year": "2026",
+    "imdbId": "tt39396318",
+    "genres": [
+      "Drammatico",
+      "Commedia",
+      "Azione"
+    ]
+  },
+  {
+    "id": 45741,
+    "slug": "lomicidio-di-jonbenet-ramsey",
+    "name": "L'omicidio di JonBenét Ramsey",
+    "type": "tv",
+    "score": "10.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+    "seasonsCount": 0,
+    "plot": "La serie ripercorre uno dei più famigerati casi irrisolti di omicidio della storia americana e le devastanti conseguenze sia personali sia pubbliche della morte di JonBenet Ramsey la notte di Natale d",
+    "year": "2026",
+    "imdbId": "tt31614143",
+    "genres": [
+      "Drammatico",
+      "Crime"
+    ]
+  },
+  {
+    "id": 45740,
+    "slug": "who-the-hell-is-hamish",
+    "name": "Who the Hell Is Hamish?",
+    "type": "tv",
+    "score": "0.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2026",
+    "imdbId": "tt44082819",
+    "genres": [
+      "Drammatico",
+      "Crime"
+    ]
+  },
+  {
     "id": 45739,
     "slug": "se-domani-non-torno",
     "name": "Se domani non torno",
@@ -456,55 +508,6 @@
       "Drammatico",
       "Thriller",
       "Mistero"
-    ]
-  },
-  {
-    "id": 45645,
-    "slug": "the-social-il-prezzo-della-verita",
-    "name": "The Social - Il prezzo della verità",
-    "type": "movie",
-    "score": "6.5",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/mJv5sV2knJtLy5ELIOilryhV59o.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/mJv5sV2knJtLy5ELIOilryhV59o.jpg",
-    "seasonsCount": 0,
-    "plot": "Frances Haugen, giovane ingegnere di Facebook, si avvale dell'aiuto di Jeff Horwitz, un reporter del Wall Street Journal, per intraprendere un pericoloso viaggio che finisce per rivelare i segreti più",
-    "year": "2026",
-    "imdbId": "tt37510326",
-    "genres": [
-      "Drammatico",
-      "Thriller"
-    ]
-  },
-  {
-    "id": 45616,
-    "slug": "provincia-bianca",
-    "name": "Provincia Bianca",
-    "type": "movie",
-    "score": "7.2",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/3K0jdJPCWurjXKWtWWJd2VjOyom.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/3K0jdJPCWurjXKWtWWJd2VjOyom.jpg",
-    "seasonsCount": 0,
-    "plot": "La storia di solitudine, l’ abbandono ed emarginazione sociale e familiare di Gianni detto “Mille lire”, impersonato da Paolo Sassanelli, ispirata alle vicende del materano Luigi, conosciuto appunto c",
-    "year": "2023",
-    "imdbId": "tt36351471",
-    "genres": [
-      "Drammatico"
-    ]
-  },
-  {
-    "id": 45611,
-    "slug": "a-nome-di-mio-figlio",
-    "name": "A nome di mio figlio",
-    "type": "movie",
-    "score": "6.4",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/EE0nu2jPKGio3ICEG193Z7DDSe.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/EE0nu2jPKGio3ICEG193Z7DDSe.jpg",
-    "seasonsCount": 0,
-    "plot": "Dopo che il figlio provoca un incidente d'autobus, Vicentina contatta le famiglie delle vittime, determinata a chiedere perdono di persona mentre affronta il proprio dolore.",
-    "year": "2026",
-    "imdbId": "tt33402927",
-    "genres": [
-      "Drammatico"
     ]
   }
 ]

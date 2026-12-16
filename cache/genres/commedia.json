@@ -1,10 +1,43 @@
 [
   {
+    "id": 45768,
+    "slug": "campioni",
+    "name": "Campioni",
+    "type": "movie",
+    "score": "0.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
+    "seasonsCount": 0,
+    "plot": "Marco è un allenatore di basket in disgrazia che, in seguito ad un’esplosione di rabbia, si ritroverà costretto ad allenare gli Squinternati. Una squadra di ragazzi neuro divergenti e con disabilità c",
+    "year": "2026",
+    "imdbId": "tt39385923",
+    "genres": [
+      "Commedia",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45750,
+    "slug": "bad-day",
+    "name": "Bad Day",
+    "type": "movie",
+    "score": "5.7",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/al623Fg6A586GAOkOJPxRerMFW9.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/al623Fg6A586GAOkOJPxRerMFW9.jpg",
+    "seasonsCount": 0,
+    "plot": "In questa commedia interpretata da Cameron Diaz, la madre single Joy lotta per mantenere una piccola promessa fatta alla figlia nella giornata più folle e difficile della sua vita.",
+    "year": "2026",
+    "imdbId": "tt37593192",
+    "genres": [
+      "Commedia"
+    ]
+  },
+  {
     "id": 45743,
     "slug": "non-ce-bisogno-di-presentazioni-con-david-letterman",
     "name": "Non c'è bisogno di presentazioni - Con David Letterman",
     "type": "tv",
-    "score": "7.0",
+    "score": "7.8",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/5dObN91CjQPUhgQoEMbpmLTtxc8.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/5dObN91CjQPUhgQoEMbpmLTtxc8.jpg",
     "seasonsCount": 0,
@@ -39,7 +72,7 @@
     "slug": "il-capo-perfetto",
     "name": "Il capo perfetto",
     "type": "tv",
-    "score": "4.9",
+    "score": "5.1",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/81f5FIjw3pPHKwzdWyPQKElpPHb.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/81f5FIjw3pPHKwzdWyPQKElpPHb.jpg",
     "seasonsCount": 0,
@@ -89,7 +122,7 @@
     "slug": "ti-presento-i-fotter",
     "name": "Ti presento i Fotter",
     "type": "movie",
-    "score": "6.4",
+    "score": "6.3",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/ijmfefIaDeDkn0P8drvsl0UCksh.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/ijmfefIaDeDkn0P8drvsl0UCksh.jpg",
     "seasonsCount": 0,
@@ -376,7 +409,7 @@
     "slug": "i-12-segni-di-valentina",
     "name": "I 12 segni di Valentina",
     "type": "tv",
-    "score": "5.9",
+    "score": "5.8",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/g3GfnAxzhfu7eYxpDLLxaqnuk97.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/g3GfnAxzhfu7eYxpDLLxaqnuk97.jpg",
     "seasonsCount": 0,
@@ -471,42 +504,6 @@
     "imdbId": "tt0076873",
     "genres": [
       "Commedia"
-    ]
-  },
-  {
-    "id": 45557,
-    "slug": "matt-helm-il-silenziatore",
-    "name": "Matt Helm il silenziatore",
-    "type": "movie",
-    "score": "5.9",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/6Iyy1jqufsIVaWEqdG9G6LS5Jd1.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/6Iyy1jqufsIVaWEqdG9G6LS5Jd1.jpg",
-    "seasonsCount": 0,
-    "plot": "Matt Helm, ex agente dell'I.C.E. (Intelligence Counter Espionage) ed ora fotografo di moda, è richiamato in servizio per sgominare l'organizzazione criminale \"Big O\" (Bureau of International Governmen",
-    "year": "1966",
-    "imdbId": "tt0060980",
-    "genres": [
-      "Commedia",
-      "Azione",
-      "Avventura"
-    ]
-  },
-  {
-    "id": 45554,
-    "slug": "condorman",
-    "name": "Condorman",
-    "type": "movie",
-    "score": "5.7",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/bVuvZlZB9N8qSqarnNqKwexjGy6.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/bVuvZlZB9N8qSqarnNqKwexjGy6.jpg",
-    "seasonsCount": 0,
-    "plot": "Il fumettista e scrittore Woody esegue una semplice operazione di corriere per il suo amico Harry che lavora per la CIA. Ma quando riesce a respingere con successo gli agenti ostili, si guadagna il ri",
-    "year": "1981",
-    "imdbId": "tt0082199",
-    "genres": [
-      "Commedia",
-      "Azione",
-      "Avventura"
     ]
   }
 ]

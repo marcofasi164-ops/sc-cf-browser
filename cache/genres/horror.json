@@ -1,5 +1,40 @@
 [
   {
+    "id": 45761,
+    "slug": "buddy",
+    "name": "Buddy",
+    "type": "movie",
+    "score": "6.5",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+    "seasonsCount": 0,
+    "plot": "Un gruppo di bambini affetti da amnesia rimane intrappolato in uno show televisivo per ragazzi degli anni '90. Lo spettacolo si trasforma rapidamente in un terrificante incubo, costringendo i partecip",
+    "year": "2026",
+    "imdbId": "tt37281055",
+    "genres": [
+      "Horror",
+      "Commedia",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": 45744,
+    "slug": "bloody-tennis",
+    "name": "Bloody Tennis",
+    "type": "movie",
+    "score": "4.7",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/3lc1DsvKGUEtAcd8Od0viYk327Y.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/3lc1DsvKGUEtAcd8Od0viYk327Y.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2026",
+    "imdbId": "tt34735922",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ]
+  },
+  {
     "id": 45716,
     "slug": "exit-8",
     "name": "Exit 8",
@@ -266,7 +301,7 @@
     "slug": "clayface",
     "name": "Clayface",
     "type": "movie",
-    "score": "7.4",
+    "score": "7.3",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/t6snh7pOxNjqs5rwP28TZmTQ0Ul.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/t6snh7pOxNjqs5rwP28TZmTQ0Ul.jpg",
     "seasonsCount": 0,
@@ -483,39 +518,6 @@
     "genres": [
       "Horror",
       "Thriller"
-    ]
-  },
-  {
-    "id": 45237,
-    "slug": "lorribile-segreto-del-dr-hichcock",
-    "name": "L'orribile segreto del Dr. Hichcock",
-    "type": "movie",
-    "score": "6.3",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/r6oxyNResEReeKHQniHkN1gOU8W.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/r6oxyNResEReeKHQniHkN1gOU8W.jpg",
-    "seasonsCount": 0,
-    "plot": "Il noto chirurgo Bernard Hichock, uccide la moglie con una dose eccessiva di anestetico e la seppellisce in un sarcofago. Dieci anni dopo torna in quella casa con la nuova moglie, Cynthia, ma quest’ul",
-    "year": "1962",
-    "imdbId": "tt0056315",
-    "genres": [
-      "Horror"
-    ]
-  },
-  {
-    "id": 45236,
-    "slug": "moontrap-destinazione-terra",
-    "name": "Moontrap - Destinazione Terra",
-    "type": "movie",
-    "score": "4.8",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/3GsEK0JsjlX6IsHmpckSDzGLzga.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/3GsEK0JsjlX6IsHmpckSDzGLzga.jpg",
-    "seasonsCount": 0,
-    "plot": "Lo Space Shuttle torna a terra, ma alcune delle apparecchiature portate a bordo iniziano a comportarsi in modo strano. Gli scienziati non sanno cosa stia succedendo e decidono di prendere tutte le pre",
-    "year": "1989",
-    "imdbId": "tt0097911",
-    "genres": [
-      "Horror",
-      "Fantascienza"
     ]
   }
 ]

@@ -1,10 +1,75 @@
 [
   {
+    "id": 45765,
+    "slug": "andrew-tate-toxic-empire",
+    "name": "Andrew Tate: Toxic Empire",
+    "type": "tv",
+    "score": "6.1",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/2WiOzg59SvGveBuZFTnfXdALcdv.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/2WiOzg59SvGveBuZFTnfXdALcdv.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2026",
+    "imdbId": "tt50289581",
+    "genres": [
+      "Documentario",
+      "Crime"
+    ]
+  },
+  {
+    "id": 45759,
+    "slug": "timberlake",
+    "name": "TIMBERLAKE",
+    "type": "tv",
+    "score": "4.2",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/87llfIAwCIlIqiDpMb4x932qTqE.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/87llfIAwCIlIqiDpMb4x932qTqE.jpg",
+    "seasonsCount": 0,
+    "plot": "Dopo 30 anni di successo senza eguali e una costante pressione mediatica, Justin Timberlake guarda alla sua vita oggi e fa i conti con i drammi, i titoli dei giornali e il prezzo di non aver mai ralle",
+    "year": "2026",
+    "imdbId": "tt52101992",
+    "genres": [
+      "Documentario"
+    ]
+  },
+  {
+    "id": 45753,
+    "slug": "caught-in-the-crackdown",
+    "name": "Caught in the Crackdown",
+    "type": "movie",
+    "score": "7.9",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/jsZaXyvx2K5Z0nsU1mlJQdGTUlj.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/jsZaXyvx2K5Z0nsU1mlJQdGTUlj.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2026",
+    "imdbId": "tt43675842",
+    "genres": [
+      "Documentario"
+    ]
+  },
+  {
+    "id": 45747,
+    "slug": "marco-bellocchio-la-porta-della-realta",
+    "name": "Marco Bellocchio - La porta della realtà",
+    "type": "movie",
+    "score": "6.6",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/lKtcKzZHoZyFVFrF2VNdfJo5imw.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/lKtcKzZHoZyFVFrF2VNdfJo5imw.jpg",
+    "seasonsCount": 0,
+    "plot": "Il documentario mostra per la prima volta Marco Bellocchio al lavoro sul set e racconta il suo approccio quotidiano alla regia.",
+    "year": "2026",
+    "imdbId": "tt43666072",
+    "genres": [
+      "Documentario"
+    ]
+  },
+  {
     "id": 45732,
     "slug": "the-baddest-speechwriter-of-all-storia-dellavvocato-di-martin-luther-king",
     "name": "The Baddest Speechwriter of All: storia dell'avvocato di Martin Luther King",
     "type": "movie",
-    "score": "7.9",
+    "score": "7.8",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/4rkG2U0OOauyiYLYsBdfuikLlWY.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/4rkG2U0OOauyiYLYsBdfuikLlWY.jpg",
     "seasonsCount": 0,
@@ -36,7 +101,7 @@
     "slug": "the-jigsaw-puzzle-murder",
     "name": "The Jigsaw Puzzle Murder",
     "type": "tv",
-    "score": "6.6",
+    "score": "6.5",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/qRlAfJ2wyxEp6MQkX47fhet5Ls9.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/qRlAfJ2wyxEp6MQkX47fhet5Ls9.jpg",
     "seasonsCount": 0,
@@ -149,7 +214,7 @@
     "slug": "give-me-the-ball",
     "name": "Give Me the Ball!",
     "type": "movie",
-    "score": "7.8",
+    "score": "7.7",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/tfQ6gFWOy82ivdgA1xzSM3i4MIO.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/tfQ6gFWOy82ivdgA1xzSM3i4MIO.jpg",
     "seasonsCount": 0,
@@ -349,7 +414,7 @@
     "slug": "the-hotline",
     "name": "The Hotline",
     "type": "movie",
-    "score": "7.1",
+    "score": "7.0",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/qTgC6JjpEkaWFYR3dSMBxSITGJD.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/qTgC6JjpEkaWFYR3dSMBxSITGJD.jpg",
     "seasonsCount": 0,
@@ -420,73 +485,6 @@
     "plot": "L'esploratore del National Geographic Bertie Gregory torna nell'Artico canadese per riconnettersi con un branco di lupi che affronta un inverno brutale, immortalando una rara caccia contro un alce tor",
     "year": "2026",
     "imdbId": "tt49241977",
-    "genres": [
-      "Documentario"
-    ]
-  },
-  {
-    "id": 45548,
-    "slug": "ninho-il-prezzo-della-fama",
-    "name": "Ninho: il prezzo della fama",
-    "type": "movie",
-    "score": "6.3",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/xy02UZTSEJWXeJXG4XGb4aWDxdP.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/xy02UZTSEJWXeJXG4XGb4aWDxdP.jpg",
-    "seasonsCount": 0,
-    "plot": "Nel 2025 Ninho è al vertice del rap francese. Dopo dieci anni di successi e sacrifici, però, pensa di abbandonare la musica. Questo documentario ripercorre la sua carriera e le difficoltà personali ch",
-    "year": "2026",
-    "imdbId": "tt49895708",
-    "genres": [
-      "Documentario",
-      "Musicale"
-    ]
-  },
-  {
-    "id": 45545,
-    "slug": "desprotexida-delitto-in-galizia",
-    "name": "Desprotexida: delitto in Galizia",
-    "type": "movie",
-    "score": "6.1",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/ljDe9CMzO7PpM86WOqIZzDfokgE.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/ljDe9CMzO7PpM86WOqIZzDfokgE.jpg",
-    "seasonsCount": 0,
-    "plot": "Nel 2015 presunti ladri lasciano Isabel Fuentes in fin di vita nella sua casa. Questo documentario ripercorre come i sospetti siano caduti rapidamente su una persona a lei vicina.",
-    "year": "2026",
-    "imdbId": "tt48500521",
-    "genres": [
-      "Documentario",
-      "Crime"
-    ]
-  },
-  {
-    "id": 45501,
-    "slug": "the-serial-killer-connection",
-    "name": "The Serial Killer Connection",
-    "type": "tv",
-    "score": "6.3",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/2QVTk55dw9tMUHDlG4027cOTNOv.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/2QVTk55dw9tMUHDlG4027cOTNOv.jpg",
-    "seasonsCount": 0,
-    "plot": "",
-    "year": "2026",
-    "imdbId": "tt46066662",
-    "genres": [
-      "Documentario",
-      "Crime"
-    ]
-  },
-  {
-    "id": 45482,
-    "slug": "kevin-costners-the-west",
-    "name": "Kevin Costner's The West",
-    "type": "tv",
-    "score": "7.1",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/bOQgliYRKC8tnQJUjqIY9uZRZoV.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/bOQgliYRKC8tnQJUjqIY9uZRZoV.jpg",
-    "seasonsCount": 0,
-    "plot": "Esplora attraverso un ritratto a più livelli della frontiera americana, dai veri pionieri alle forze dell'ordine e alle battaglie per la terra e la libertà.",
-    "year": "2025",
-    "imdbId": "tt27052640",
     "genres": [
       "Documentario"
     ]

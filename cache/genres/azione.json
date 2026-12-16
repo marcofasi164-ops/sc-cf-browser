@@ -1,5 +1,77 @@
 [
   {
+    "id": 45756,
+    "slug": "the-beast",
+    "name": "The Beast",
+    "type": "movie",
+    "score": "4.3",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/AjUrBWG5c526TSTRDUxsY6zVS4i.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/AjUrBWG5c526TSTRDUxsY6zVS4i.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2026",
+    "imdbId": "tt29256561",
+    "genres": [
+      "Azione",
+      "Thriller"
+    ]
+  },
+  {
+    "id": 45755,
+    "slug": "lodissea",
+    "name": "L'Odissea",
+    "type": "tv",
+    "score": "7.1",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/zVO6Y8IRPsoF0uZjY42KGOz0ZGy.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/zVO6Y8IRPsoF0uZjY42KGOz0ZGy.jpg",
+    "seasonsCount": 0,
+    "plot": "Ulisse lascia sua moglie Penelope e suo figlio Telemaco per prendere parte all'assedio di Troia. La città resiste stoicamente all'assedio e non può essere presa con la forza, tanto che l'esercito asse",
+    "year": "1997",
+    "imdbId": "tt0118414",
+    "genres": [
+      "Azione",
+      "Avventura",
+      "Fantascienza",
+      "Fantasy",
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45754,
+    "slug": "unaltra-notte-violenta-e-silenziosa",
+    "name": "Un'altra notte violenta e silenziosa",
+    "type": "movie",
+    "score": "6.4",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/bNkNwDauttBSTmDP23LEesAK1Wl.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/bNkNwDauttBSTmDP23LEesAK1Wl.jpg",
+    "seasonsCount": 0,
+    "plot": "Il non proprio bonario San Nicola torna in azione per fermare uno spietato boss della criminalità che sta seminando il terrore tra i negozianti del centro commerciale Silver Bell Mall. Ma quando Babbo",
+    "year": "2026",
+    "imdbId": "tt32432428",
+    "genres": [
+      "Azione",
+      "Commedia"
+    ]
+  },
+  {
+    "id": 45752,
+    "slug": "sakamoto-days",
+    "name": "SAKAMOTO DAYS",
+    "type": "movie",
+    "score": "6.3",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/8Q3G7ZWfHiNI3fdx0qZnnQ07GW0.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/8Q3G7ZWfHiNI3fdx0qZnnQ07GW0.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2026",
+    "imdbId": "tt38488719",
+    "genres": [
+      "Azione",
+      "Commedia",
+      "Crime"
+    ]
+  },
+  {
     "id": 45719,
     "slug": "shadows-of-the-ten-ninja",
     "name": "Shadows of the Ten Ninja",
@@ -130,7 +202,7 @@
     "slug": "come-rapinare-una-banca",
     "name": "Come rapinare una banca",
     "type": "movie",
-    "score": "6.4",
+    "score": "6.3",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/yCe2MYFMdou7LCCf0bogGWNdl1f.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/yCe2MYFMdou7LCCf0bogGWNdl1f.jpg",
     "seasonsCount": 0,
@@ -445,7 +517,7 @@
     "slug": "demons-crest",
     "name": "Demons' Crest",
     "type": "tv",
-    "score": "6.3",
+    "score": "6.2",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/dRflgHEhzpy12nsYR11hvdoHEoK.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/dRflgHEhzpy12nsYR11hvdoHEoK.jpg",
     "seasonsCount": 0,
@@ -475,76 +547,6 @@
     "genres": [
       "Azione",
       "Commedia"
-    ]
-  },
-  {
-    "id": 45453,
-    "slug": "sette-uomini-da-uccidere",
-    "name": "Sette uomini da uccidere",
-    "type": "movie",
-    "score": "5.8",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/btiZ1zyHY1EzlPnrKKN3sWc4NcU.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/btiZ1zyHY1EzlPnrKKN3sWc4NcU.jpg",
-    "seasonsCount": 0,
-    "plot": "Sull'isola dell'Hawaii, una dinamica organizzazione criminale gestita da sette boss del crimine vuole far fuori i suoi leader politici, per impadronirsi del 50º Stato e saccheggiare la terra. Sebbene ",
-    "year": "1979",
-    "imdbId": "tt0079882",
-    "genres": [
-      "Azione",
-      "Drammatico"
-    ]
-  },
-  {
-    "id": 45445,
-    "slug": "the-isolate-thief",
-    "name": "The Isolate Thief",
-    "type": "movie",
-    "score": "5.7",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/gmmCh2BvTKp0YGT2FYG0eOQJELi.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/gmmCh2BvTKp0YGT2FYG0eOQJELi.jpg",
-    "seasonsCount": 0,
-    "plot": "Una giovane donna intrappolata come unica custode di un remoto avamposto dell'Unione durante un rigido inverno della Guerra Civile deve sconfiggere una banda di spietati fuorilegge a caccia di oro rub",
-    "year": "2026",
-    "imdbId": "tt35051162",
-    "genres": [
-      "Azione",
-      "Drammatico",
-      "Western"
-    ]
-  },
-  {
-    "id": 45428,
-    "slug": "giustizia-parallela",
-    "name": "Giustizia parallela",
-    "type": "movie",
-    "score": "4.3",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/paU5YdH6KK3qK6zmnmjrMmcejNg.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/paU5YdH6KK3qK6zmnmjrMmcejNg.jpg",
-    "seasonsCount": 0,
-    "plot": "Il colonnello Strauss è un ufficiale che non concede spazio alle mediazioni, ma non ha fatto i conti con il tenente John Murphy, alle prese di una missione sotto copertura per indagare su un tribunale",
-    "year": "2000",
-    "imdbId": "tt0236013",
-    "genres": [
-      "Azione",
-      "Avventura"
-    ]
-  },
-  {
-    "id": 45409,
-    "slug": "apocalipsis-z-il-nuovo-mondo",
-    "name": "Apocalipsis Z: Il Nuovo Mondo",
-    "type": "movie",
-    "score": "5.1",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/hw78twOV8j0K45Avcltl2aSxrx0.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/hw78twOV8j0K45Avcltl2aSxrx0.jpg",
-    "seasonsCount": 0,
-    "plot": "Le Isole Canarie sono diventate l'ultimo rifugio d'Europa in seguito allo scoppio dell'epidemia del virus TSJ. Quando una missione speciale parte per la terraferma alla ricerca di rifornimenti vitali,",
-    "year": "2026",
-    "imdbId": "tt37522541",
-    "genres": [
-      "Azione",
-      "Thriller",
-      "Horror"
     ]
   }
 ]

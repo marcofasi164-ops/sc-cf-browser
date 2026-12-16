@@ -1,10 +1,159 @@
 [
   {
+    "id": 45770,
+    "slug": "give-me-some-sugah",
+    "name": "Give Me Some Sugah",
+    "type": "movie",
+    "score": "0.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/jCo0WJZtVqAlNfgB4mthc5yGyuy.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/jCo0WJZtVqAlNfgB4mthc5yGyuy.jpg",
+    "seasonsCount": 0,
+    "plot": "In Give Me Some Sugah, ispirato all'incredibile storia vera di Lenore Lindsey, una scoperta sconvolgente spinge la proprietaria di una pasticceria di Chicago a recuperare il tempo perduto, rimarginare",
+    "year": "2026",
+    "imdbId": "tt38884617",
+    "genres": [
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45769,
+    "slug": "tyler-perrys-ruthless",
+    "name": "Tyler Perry's Ruthless",
+    "type": "tv",
+    "score": "4.7",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/c2sBZga1A6cQnKfsDjSXddhmkad.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/c2sBZga1A6cQnKfsDjSXddhmkad.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2020",
+    "imdbId": "tt11306366",
+    "genres": [
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45767,
+    "slug": "sunshine-girls",
+    "name": "Sunshine Girls",
+    "type": "tv",
+    "score": "0.0",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2026",
+    "imdbId": "tt44230388",
+    "genres": [
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45766,
+    "slug": "tantara",
+    "name": "Tantara",
+    "type": "tv",
+    "score": "7.9",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/foT1eLEACnanxo9qM7DK0GlCSnP.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/foT1eLEACnanxo9qM7DK0GlCSnP.jpg",
+    "seasonsCount": 0,
+    "plot": "Amici di umili origini colgono l'occasione di farsi strada nello sfavillante mondo dello spettacolo coreano degli anni '70, lottando per trasformare la propria ambizione in gloria.",
+    "year": "2026",
+    "imdbId": "tt35685457",
+    "genres": [
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45764,
+    "slug": "bienvenidos-a-el-bulli",
+    "name": "Bienvenidos a El Bulli",
+    "type": "tv",
+    "score": "7.7",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/snrRW8Dc4iMMWqSXejxr0LvMhJs.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/snrRW8Dc4iMMWqSXejxr0LvMhJs.jpg",
+    "seasonsCount": 0,
+    "plot": "Le origini e l'ascesa di Ferran Adrià sono il soggetto di questa serie biografica che racconta come lo chef abbia trasformato El Bulli in uno dei migliori ristoranti del mondo.",
+    "year": "2026",
+    "imdbId": "tt38483587",
+    "genres": [
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45763,
+    "slug": "rebus-per-un-assassino",
+    "name": "Rebus per un assassino",
+    "type": "movie",
+    "score": "6.2",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/7cZBebDvzkzFoaSFWeGAkf8xyp7.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/7cZBebDvzkzFoaSFWeGAkf8xyp7.jpg",
+    "seasonsCount": 0,
+    "plot": "Nick Kegan (Jeff Bridges), il rampollo di una potente famiglia americana, fa del suo meglio per cancellare dai ricordi l'ombra dell'omicidio del fratello maggiore, ex presidente degli Stati Uniti. Men",
+    "year": "1979",
+    "imdbId": "tt0080139",
+    "genres": [
+      "Drammatico",
+      "Mistero",
+      "Thriller",
+      "Commedia"
+    ]
+  },
+  {
+    "id": 45760,
+    "slug": "last-note",
+    "name": "Last Note",
+    "type": "tv",
+    "score": "3.9",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/2WnHysClYxI2kdKcw8Lbvrcfs4e.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/2WnHysClYxI2kdKcw8Lbvrcfs4e.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2026",
+    "imdbId": "tt43618934",
+    "genres": [
+      "Drammatico"
+    ]
+  },
+  {
+    "id": 45758,
+    "slug": "club-de-cuervos",
+    "name": "Club de Cuervos",
+    "type": "tv",
+    "score": "8.2",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/aFJs0FleXmhfYWkxPqeayghQnXe.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/aFJs0FleXmhfYWkxPqeayghQnXe.jpg",
+    "seasonsCount": 0,
+    "plot": "Dai creatori di \"Nosotros los Nobles\", un comedy drama che racconta aspettative e lotte famigliari di due fratelli eredi di una squadra di calcio.",
+    "year": "2015",
+    "imdbId": "tt4680240",
+    "genres": [
+      "Drammatico",
+      "Commedia"
+    ]
+  },
+  {
+    "id": 45748,
+    "slug": "ragione-e-sentimento",
+    "name": "Ragione e sentimento",
+    "type": "movie",
+    "score": "7.1",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/bwZCHb0qCFP2QT3QylGixpsNo8D.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/bwZCHb0qCFP2QT3QylGixpsNo8D.jpg",
+    "seasonsCount": 0,
+    "plot": "La storia segue le vicende delle sorelle Elinor e Marianne Dashwood che, insieme alla madre e alla sorella minore Margaret, si ritrovano improvvisamente in ristrettezze economiche dopo la morte del pa",
+    "year": "2026",
+    "imdbId": "tt13609648",
+    "genres": [
+      "Drammatico",
+      "Romantico"
+    ]
+  },
+  {
     "id": 45742,
     "slug": "permafrost",
     "name": "Permafrost",
     "type": "movie",
-    "score": "0.0",
+    "score": "5.9",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/3H3s1dA2jfY7SBM3YFPcaAdfk68.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/3H3s1dA2jfY7SBM3YFPcaAdfk68.jpg",
     "seasonsCount": 0,
@@ -22,7 +171,7 @@
     "slug": "lomicidio-di-jonbenet-ramsey",
     "name": "L'omicidio di JonBenét Ramsey",
     "type": "tv",
-    "score": "10.0",
+    "score": "7.0",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
     "seasonsCount": 0,
@@ -39,7 +188,7 @@
     "slug": "who-the-hell-is-hamish",
     "name": "Who the Hell Is Hamish?",
     "type": "tv",
-    "score": "0.0",
+    "score": "7.4",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
     "seasonsCount": 0,
@@ -72,7 +221,7 @@
     "slug": "bunt",
     "name": "Bunt",
     "type": "tv",
-    "score": "0.0",
+    "score": "7.2",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/iVDjQgaZIvwUAHcUUoEvn5OUloU.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/iVDjQgaZIvwUAHcUUoEvn5OUloU.jpg",
     "seasonsCount": 0,
@@ -106,7 +255,7 @@
     "slug": "la-sacra-reliquia",
     "name": "La sacra reliquia",
     "type": "tv",
-    "score": "7.6",
+    "score": "7.1",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
     "seasonsCount": 0,
@@ -124,7 +273,7 @@
     "slug": "seveso-il-disastro-della-diossina",
     "name": "Seveso: il disastro della diossina",
     "type": "tv",
-    "score": "7.2",
+    "score": "7.3",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/liRisI2mW9eIz9V9TYb5yjpRHt9.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/liRisI2mW9eIz9V9TYb5yjpRHt9.jpg",
     "seasonsCount": 0,
@@ -175,7 +324,7 @@
     "slug": "orgoglio-e-pregiudizio",
     "name": "Orgoglio e pregiudizio",
     "type": "tv",
-    "score": "6.5",
+    "score": "6.6",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
     "seasonsCount": 0,
@@ -191,7 +340,7 @@
     "slug": "empress-of-flames",
     "name": "Empress of Flames",
     "type": "tv",
-    "score": "5.9",
+    "score": "5.5",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/uisfifX5MFwLIGdlG5mP3wTuZFr.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/uisfifX5MFwLIGdlG5mP3wTuZFr.jpg",
     "seasonsCount": 0,
@@ -352,162 +501,6 @@
     "genres": [
       "Drammatico",
       "Romantico"
-    ]
-  },
-  {
-    "id": 45673,
-    "slug": "tony-diario-di-un-giovane-cuoco",
-    "name": "Tony - Diario di un giovane cuoco",
-    "type": "movie",
-    "score": "7.2",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/nJwhcJyoUipwf5TKf2mE460Tf98.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/nJwhcJyoUipwf5TKf2mE460Tf98.jpg",
-    "seasonsCount": 0,
-    "plot": "Quando il diciannovenne Anthony Bourdain arriva a Provincetown, finisce per ritrovarsi nel mondo caotico della cucina di un ristorante, dando il via a un'estate che segnerà il corso della sua vita.",
-    "year": "2026",
-    "imdbId": "tt33095251",
-    "genres": [
-      "Drammatico",
-      "Commedia"
-    ]
-  },
-  {
-    "id": 45670,
-    "slug": "il-bambino",
-    "name": "Il bambino",
-    "type": "movie",
-    "score": "5.6",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/gQOiblIpIojcsfFW4P2Yj68crq1.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/gQOiblIpIojcsfFW4P2Yj68crq1.jpg",
-    "seasonsCount": 0,
-    "plot": "Il bambino racconta la storia di Mariaje (Belén Cuesta) e Nicasio (Karra Elejalde), la madre e il nonno di uno dei bambini morti in un'esplosione causata da una fuga di gas in una città dei Paesi Basc",
-    "year": "2026",
-    "imdbId": "tt36823912",
-    "genres": [
-      "Drammatico"
-    ]
-  },
-  {
-    "id": 45665,
-    "slug": "what-remains",
-    "name": "What Remains",
-    "type": "movie",
-    "score": "4.9",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/7sRXV5sUsSU22WvQOsb3XxKFebC.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/7sRXV5sUsSU22WvQOsb3XxKFebC.jpg",
-    "seasonsCount": 0,
-    "plot": "",
-    "year": "2024",
-    "imdbId": "tt15825188",
-    "genres": [
-      "Drammatico",
-      "Crime"
-    ]
-  },
-  {
-    "id": 45662,
-    "slug": "la-banda-di-eddie",
-    "name": "La banda di Eddie",
-    "type": "movie",
-    "score": "6.9",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/8sXVPf3u07b5qTwgXAQPlwRl4Pm.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/8sXVPf3u07b5qTwgXAQPlwRl4Pm.jpg",
-    "seasonsCount": 0,
-    "plot": "Agli inizi dell'era rock, Eddie Wilson, leader di un gruppo promettente, muore in un incidente, dopo il rifiuto di un discografico a produrre la nuova raccolta di canzoni. Molti anni dopo, una giornal",
-    "year": "1983",
-    "imdbId": "tt0085475",
-    "genres": [
-      "Drammatico",
-      "Musicale",
-      "Mistero"
-    ]
-  },
-  {
-    "id": 45661,
-    "slug": "codice-privato",
-    "name": "Codice privato",
-    "type": "movie",
-    "score": "5.4",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/qAj32v1uLonAd4srkXSsUmhcDj2.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/qAj32v1uLonAd4srkXSsUmhcDj2.jpg",
-    "seasonsCount": 0,
-    "plot": "Ambientato in una lussuosa mansarda. Ornella muti, che interpreta Anna, è l’unica attrice del film. Anna, abbandonata dal compagno, tenta di spiegarsene i motivi. L’uomo ha protetto i dati del suo com",
-    "year": "1988",
-    "imdbId": "tt0094892",
-    "genres": [
-      "Drammatico",
-      "Romantico"
-    ]
-  },
-  {
-    "id": 45659,
-    "slug": "segreti-di-stato",
-    "name": "Segreti di stato",
-    "type": "tv",
-    "score": "6.6",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/f7tksyddK3VvismfoWCwpXPqz0x.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/f7tksyddK3VvismfoWCwpXPqz0x.jpg",
-    "seasonsCount": 0,
-    "plot": "Kate Henderson è una agente dell’MI6 e capo della sezione che si occupa della Russia. Durante una missione ad Istanbul apprende di un tentativo di infiltrazione all’interno dei vertici del governo ing",
-    "year": "2026",
-    "imdbId": "tt32477632",
-    "genres": [
-      "Drammatico",
-      "Guerra",
-      "Spionaggio",
-      "Crime"
-    ]
-  },
-  {
-    "id": 45657,
-    "slug": "dalle-9-alle-18",
-    "name": "Dalle 9 alle 18",
-    "type": "tv",
-    "score": "0.0",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
-    "seasonsCount": 0,
-    "plot": "Accusata ingiustamente dell'incendio di un'auto, la manager della Chronic Motors Kang Yi-ji viene demansionata. Troverà amore e felicità in ufficio?",
-    "year": "2026",
-    "imdbId": "",
-    "genres": [
-      "Drammatico",
-      "Commedia"
-    ]
-  },
-  {
-    "id": 45655,
-    "slug": "scuola-per-guerrieri-coraggiosi",
-    "name": "Scuola per guerrieri coraggiosi",
-    "type": "movie",
-    "score": "6.4",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/naeCYQHH3CJ6uj47EYd9jHNtxIe.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/naeCYQHH3CJ6uj47EYd9jHNtxIe.jpg",
-    "seasonsCount": 0,
-    "plot": "Jake, un Navy SEAL ferito, diventa il mentore del timido Marc e, con la disciplina militare, lo aiuta a diventare un vero Guerriero alle superiori.",
-    "year": "2026",
-    "imdbId": "tt32213169",
-    "genres": [
-      "Drammatico",
-      "Famiglia"
-    ]
-  },
-  {
-    "id": 45648,
-    "slug": "una-magnum-special-per-tony-saitta",
-    "name": "Una Magnum Special per Tony Saitta",
-    "type": "movie",
-    "score": "6.3",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/hyVndkBO1nE3auKnNDn8Dj6wtuO.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/hyVndkBO1nE3auKnNDn8Dj6wtuO.jpg",
-    "seasonsCount": 0,
-    "plot": "Il Capitano Saitta sta indagando sulla morte della sorella, una studentessa che è stata avvelenata da qualcuno per motivi ignoti. Scopre che la ragazza aveva una relazione con uno dei suoi professori:",
-    "year": "1976",
-    "imdbId": "tt0074083",
-    "genres": [
-      "Drammatico",
-      "Thriller",
-      "Mistero"
     ]
   }
 ]

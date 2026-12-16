@@ -1,5 +1,40 @@
 [
   {
+    "id": 45757,
+    "slug": "garfield",
+    "name": "Garfield",
+    "type": "tv",
+    "score": "6.9",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2026",
+    "imdbId": "tt40476444",
+    "genres": [
+      "Animazione",
+      "Commedia",
+      "Famiglia"
+    ]
+  },
+  {
+    "id": 45745,
+    "slug": "lil-kev",
+    "name": "Lil Kev",
+    "type": "tv",
+    "score": "5.3",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/rnWr6Xr72Lsqf2JH52BdticR3Dc.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/rnWr6Xr72Lsqf2JH52BdticR3Dc.jpg",
+    "seasonsCount": 0,
+    "plot": "",
+    "year": "2025",
+    "imdbId": "tt7983898",
+    "genres": [
+      "Animazione",
+      "Commedia"
+    ]
+  },
+  {
     "id": 45711,
     "slug": "diario-di-una-schiappa-a-natale-una-vacanza-da-panico",
     "name": "Diario di una schiappa a Natale - Una vacanza da panico",
@@ -42,7 +77,7 @@
     "slug": "fulmine-una-renna-speciale",
     "name": "Fulmine, una renna speciale",
     "type": "movie",
-    "score": "5.9",
+    "score": "5.8",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/mdJruetfU43UKj1B3UgRdTJJSAn.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/mdJruetfU43UKj1B3UgRdTJJSAn.jpg",
     "seasonsCount": 0,
@@ -81,7 +116,7 @@
     "slug": "la-famiglia-proud-wizmas",
     "name": "La Famiglia Proud - Wizmas",
     "type": "movie",
-    "score": "6.1",
+    "score": "6.2",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/9nFa7GEw9FmZWn3gaFhLvVrhVDY.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/9nFa7GEw9FmZWn3gaFhLvVrhVDY.jpg",
     "seasonsCount": 0,
@@ -208,7 +243,7 @@
     "slug": "wildwood-i-segreti-del-bosco-proibito",
     "name": "Wildwood - I segreti del bosco proibito",
     "type": "movie",
-    "score": "8.5",
+    "score": "8.4",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/kfczsvfehVNDwzWiPuKAuQclzl7.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/kfczsvfehVNDwzWiPuKAuQclzl7.jpg",
     "seasonsCount": 0,
@@ -516,40 +551,6 @@
       "Avventura",
       "Fantascienza",
       "Fantasy"
-    ]
-  },
-  {
-    "id": 45407,
-    "slug": "kakushigoto-theatrical-edition",
-    "name": "Kakushigoto Theatrical Edition",
-    "type": "movie",
-    "score": "6.5",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/vcNvb02AvrStyGvv5ZMTBHXNeF1.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/vcNvb02AvrStyGvv5ZMTBHXNeF1.jpg",
-    "seasonsCount": 0,
-    "plot": "",
-    "year": "2021",
-    "imdbId": "tt14402928",
-    "genres": [
-      "Animazione",
-      "Commedia"
-    ]
-  },
-  {
-    "id": 45406,
-    "slug": "il-movimento-della-terra",
-    "name": "Il movimento della Terra",
-    "type": "tv",
-    "score": "8.4",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/crV1eBtpI5F4nlMwzrBrh4zZuFV.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/crV1eBtpI5F4nlMwzrBrh4zZuFV.jpg",
-    "seasonsCount": 0,
-    "plot": "Dopo aver appreso insegnamenti considerati eretici sulla Terra e sul Sole, un bambino prodigio deve trovare le ricerche nascoste del suo maestro eludendo l'Inquisizione.",
-    "year": "2024",
-    "imdbId": "tt33044444",
-    "genres": [
-      "Animazione",
-      "Drammatico"
     ]
   }
 ]

@@ -1,5 +1,37 @@
 [
   {
+    "id": 45762,
+    "slug": "azione-esecutiva",
+    "name": "Azione esecutiva",
+    "type": "movie",
+    "score": "6.7",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/8cbEwVaxpBuWzzIT2d1qGblwuH1.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/8cbEwVaxpBuWzzIT2d1qGblwuH1.jpg",
+    "seasonsCount": 0,
+    "plot": "In seguito alla crescente popolarità del presidente John Fitzgerald Kennedy, noto per le sue idee liberali e per l'impegno umanitario, un gruppo di magnati del petrolio del Texas si riunisce assieme a",
+    "year": "1973",
+    "imdbId": "tt0070046",
+    "genres": [
+      "Thriller"
+    ]
+  },
+  {
+    "id": 45751,
+    "slug": "in-nome-di-altri",
+    "name": "In nome di altri",
+    "type": "movie",
+    "score": "7.5",
+    "posterUrl": "https://img.streaming-community.ws/t/p/w500/fRgomFlxYExJnCfjBmsXNoQyf6q.jpg",
+    "coverUrl": "https://img.streaming-community.ws/t/p/w500/fRgomFlxYExJnCfjBmsXNoQyf6q.jpg",
+    "seasonsCount": 0,
+    "plot": "La mattina del 24 dicembre, un uomo si presenta alla polizia e confessa di avere ucciso due o tre persone. Ma dietro la sua confessione si cela una domanda ben più difficile: perché ha deciso di costi",
+    "year": "2026",
+    "imdbId": "tt38973703",
+    "genres": [
+      "Thriller"
+    ]
+  },
+  {
     "id": 45735,
     "slug": "american-sweatshop",
     "name": "American Sweatshop",
@@ -266,7 +298,7 @@
     "slug": "lost-angel",
     "name": "Lost Angel",
     "type": "movie",
-    "score": "5.2",
+    "score": "5.1",
     "posterUrl": "https://img.streaming-community.ws/t/p/w500/yvnHiSt2cvQL7eVQtlGZ3tVh3VE.jpg",
     "coverUrl": "https://img.streaming-community.ws/t/p/w500/yvnHiSt2cvQL7eVQtlGZ3tVh3VE.jpg",
     "seasonsCount": 0,
@@ -484,38 +516,6 @@
     "genres": [
       "Thriller",
       "Drammatico"
-    ]
-  },
-  {
-    "id": 45037,
-    "slug": "fall-2-deadpoint",
-    "name": "Fall 2: Deadpoint",
-    "type": "movie",
-    "score": "5.2",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg",
-    "seasonsCount": 0,
-    "plot": "Durante una pericolosa scalata sul monte Kwan in Thailandia, due alpinisti rimangono intrappolati a migliaia di piedi dal suolo, dove altezze che inducono vertigini, pura esposizione e probabilità imp",
-    "year": "2026",
-    "imdbId": "tt31192372",
-    "genres": [
-      "Thriller"
-    ]
-  },
-  {
-    "id": 45012,
-    "slug": "fanum-ombre-dal-passato",
-    "name": "Fanum – Ombre dal passato",
-    "type": "movie",
-    "score": "4.5",
-    "posterUrl": "https://img.streaming-community.ws/t/p/w500/uZoEeSvlEkwXjpp6s0X164dkinP.jpg",
-    "coverUrl": "https://img.streaming-community.ws/t/p/w500/uZoEeSvlEkwXjpp6s0X164dkinP.jpg",
-    "seasonsCount": 0,
-    "plot": "Marianne (Valeria Solarino) è un’archeologa anglo-italiana, grande esperta della civiltà etrusca, che torna a Tarquinia per vendere la casa di famiglia. Nello studio ritrova le ultime ricerche della m",
-    "year": "2024",
-    "imdbId": "tt25188294",
-    "genres": [
-      "Thriller"
     ]
   }
 ]
